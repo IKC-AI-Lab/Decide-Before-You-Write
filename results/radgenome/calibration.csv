@@ -1,0 +1,19 @@
+finding,scale,shift
+Medical material,0.7077,-1.8856
+Arterial wall calcification,0.7719,-0.9153
+Cardiomegaly,0.8007,-2.4499
+Pericardial effusion,0.5148,-2.2462
+Coronary artery wall calcification,0.6554,-1.0854
+Hiatal hernia,0.8888,-2.0426
+Lymphadenopathy,0.7475,-1.0849
+Emphysema,0.7301,-1.3543
+Atelectasis,1.0399,-1.0456
+Lung nodule,1.0705,-0.3545
+Lung opacity,0.8229,-0.6368
+Pulmonary fibrotic sequela,0.8217,-1.0663
+Pleural effusion,0.6785,-1.5726
+Mosaic attenuation pattern,0.6505,-1.9531
+Peribronchial thickening,0.6774,-1.9821
+Consolidation,0.7912,-1.5477
+Bronchiectasis,0.7247,-2.0226
+Interlobular septal thickening,0.7558,-2.3304

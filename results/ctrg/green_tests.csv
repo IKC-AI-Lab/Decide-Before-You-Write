@@ -1,0 +1,11 @@
+candidate,reference,metric,volumes,candidate_value,reference_value,delta,ci_low,ci_high,p
+final,reg2rg,green,361,0.4697,0.4401,-0.0296,-0.0451,-0.0134,0.0004
+final,reg2rg,significant_errors,361,4.7701,5.554,0.7839,0.5485,1.0139,0.0
+final,retrieval_ecc,green,361,0.4195,0.4401,0.0207,0.0103,0.0316,0.0
+final,retrieval_ecc,significant_errors,361,5.7479,5.554,-0.1939,-0.4072,0.0249,0.0744
+final,template_edit,green,361,0.4198,0.4401,0.0203,0.0095,0.0313,0.0004
+final,template_edit,significant_errors,361,5.7562,5.554,-0.2022,-0.3961,-0.0092,0.0404
+gated,final,green,361,0.4401,0.4519,0.0117,0.0059,0.0177,0.0
+gated,final,significant_errors,361,5.554,5.4035,-0.1505,-0.277,-0.0295,0.0164
+reg2rg_ecc,reg2rg,green,361,0.4697,0.4269,-0.0427,-0.0577,-0.0274,0.0
+reg2rg_ecc,reg2rg,significant_errors,361,4.7701,5.7202,0.9501,0.7064,1.1884,0.0

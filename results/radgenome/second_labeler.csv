@@ -1,0 +1,48 @@
+split,quantity,value,sd_or_ci_low,ci_high
+dev,qwen_vs_official_macro_f1,0.9083,,
+dev,radbert_vs_official_macro_f1,0.9573,,
+dev,kappa_qwen_radbert_pooled,0.8985,,
+valid,ce_lab2[final#42],0.4745,,
+valid,ce_lab2[final#7],0.4778,,
+valid,ce_lab2[final#123],0.4738,,
+valid,ce_lab2[two_state],0.4951,,
+valid,ce_lab2[head],0.472,,
+valid,ce_lab2[ctclip],0.2618,,
+valid,ce_lab2[x8_na],0.4724,,
+valid,ce_lab2[template_edit],0.478,,
+valid,ce_lab2[reg2rg],0.1834,,
+valid,ce_lab2[reg2rg_ecc],0.4755,,
+valid,ce_lab2[diffvp],0.3209,,
+valid,ce_lab2[m3d],0.1447,,
+valid,ce_lab2[diffvp_ecc],0.4666,,
+valid,ce_lab2_mean[final],0.4754,0.0022,
+valid,ce_lab2_mean[two_state],0.4951,,
+valid,ce_lab2_mean[head],0.472,,
+valid,ce_lab2_mean[ctclip],0.2618,,
+valid,ce_lab2_mean[x8_na],0.4724,,
+valid,ce_lab2_mean[template_edit],0.478,,
+valid,ce_lab2_mean[reg2rg],0.1834,,
+valid,ce_lab2_mean[reg2rg_ecc],0.4755,,
+valid,ce_lab2_mean[diffvp],0.3209,,
+valid,ce_lab2_mean[m3d],0.1447,,
+valid,ce_lab2_mean[diffvp_ecc],0.4666,,
+valid,delta[final - reg2rg][seed42],0.2911,0.271,0.31
+valid,delta[final - reg2rg][seed7],0.2944,0.2741,0.3133
+valid,delta[final - reg2rg][seed123],0.2904,0.2703,0.3093
+valid,delta[final - reg2rg][mean],0.2919,,
+valid,delta[final - diffvp][seed42],0.1536,0.1359,0.171
+valid,delta[final - diffvp][seed7],0.157,0.1394,0.1739
+valid,delta[final - diffvp][seed123],0.1529,0.1355,0.1699
+valid,delta[final - diffvp][mean],0.1545,,
+valid,delta[final - template_edit][seed42],-0.0035,-0.0075,0.0005
+valid,delta[final - template_edit][seed7],-0.0001,-0.0044,0.0043
+valid,delta[final - template_edit][seed123],-0.0042,-0.0081,-0.0005
+valid,delta[final - template_edit][mean],-0.0026,,
+valid,delta[final - two_state][seed42],-0.0206,-0.0299,-0.0112
+valid,delta[final - two_state][seed7],-0.0173,-0.0272,-0.0076
+valid,delta[final - two_state][seed123],-0.0213,-0.0308,-0.0119
+valid,delta[final - two_state][mean],-0.0197,,
+valid,delta[final - ctclip][seed42],0.2127,0.1953,0.2296
+valid,delta[final - ctclip][seed7],0.2161,0.1986,0.2332
+valid,delta[final - ctclip][seed123],0.212,0.1945,0.229
+valid,delta[final - ctclip][mean],0.2136,,

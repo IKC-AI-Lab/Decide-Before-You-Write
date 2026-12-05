@@ -1,0 +1,4 @@
+model,n_train,n_dev,best_epoch,dev_macro_auroc,dev_brier_micro
+encoder,1299,144,13,0.784,0.1028
+region_encoder,1299,144,1,0.7757,0.0785
+anatomy_readout,957,111,3,0.7908,0.0734

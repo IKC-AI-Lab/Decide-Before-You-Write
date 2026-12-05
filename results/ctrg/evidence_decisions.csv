@@ -1,0 +1,5 @@
+split,source,macro_f1,macro_auroc,present_per_volume
+dev,CT_EVIDENCE,0.2797,0.7763,2.7569
+dev,probe,0.2857,0.7083,2.9444
+valid,CT_EVIDENCE,0.2036,0.6755,2.7341
+valid,probe,0.1509,0.6694,3.0

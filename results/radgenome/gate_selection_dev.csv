@@ -1,0 +1,12 @@
+name,source,tau,false_stated_drop,ce_lab,delta_ce_lab,delta_bl4_seed42,precision,recall,fewer_false_findings,useful_flags,chosen
+decisions_q10,decisions,0.2665,0.1389,0.5122,-0.0113,-0.0419,0.5031,0.6878,False,True,0
+decisions_q15,decisions,0.286,0.208,0.5139,-0.0095,0.0374,0.5175,0.6701,False,True,1
+decisions_q20,decisions,0.3038,0.2733,0.508,-0.0154,0.1155,0.5318,0.6512,False,True,0
+decisions_q25,decisions,0.3232,0.3322,0.4972,-0.0262,0.1908,0.5442,0.629,False,True,0
+decisions_q30,decisions,0.3425,0.3821,0.4884,-0.035,0.2188,0.5529,0.6027,False,True,0
+decisions_q35,decisions,0.3627,0.4358,0.4787,-0.0448,0.2164,0.5659,0.58,False,True,0
+decisions_q40,decisions,0.3854,0.4858,0.469,-0.0544,0.1934,0.5778,0.555,False,True,0
+refined_q20,refined,0.6018,0.1462,0.5142,-0.0092,0.1114,0.4945,0.6588,False,True,0
+refined_q40,refined,0.7007,0.2992,0.4934,-0.0301,0.0973,0.5061,0.5664,False,True,0
+refined_q60,refined,0.8072,0.4582,0.4656,-0.0578,-0.0645,0.5204,0.4637,False,True,0
+refined_q80,refined,0.9156,0.585,0.4093,-0.1141,-0.242,0.5226,0.3584,False,True,0

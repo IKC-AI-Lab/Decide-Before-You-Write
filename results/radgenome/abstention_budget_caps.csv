@@ -1,0 +1,7 @@
+budget_ratio,split,false_stated,false_denied,ce_lab,unknown_share,ce_lab_loss_dev
+0.50,dev,1.2439,,0.4908,0.4488,0.0206
+0.50,valid_seed42_override,1.227,0.0217,0.4923,0.4509,
+0.57,dev,1.4135,,0.4988,0.4302,0.0126
+0.57,valid_seed42_override,1.4092,0.0217,0.4986,0.4322,
+0.65,dev,1.5915,,0.5035,0.4112,0.0079
+0.65,valid_seed42_override,1.5742,0.0249,0.5052,0.4126,

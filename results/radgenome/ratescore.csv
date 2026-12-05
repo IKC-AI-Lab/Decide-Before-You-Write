@@ -1,0 +1,6 @@
+system,reports,mean_native_empty_rule,mean_empty0,empty_hypotheses,nonblank_no_sentence_fallbacks
+template_edit,1564,0.7072,0.7072,0,0
+reg2rg,1564,0.6687,0.6687,0,0
+final_seed42,1564,0.7087,0.7087,0,0
+final_seed7,1564,0.7049,0.7049,0,0
+final_seed123,1564,0.7089,0.7089,0,0

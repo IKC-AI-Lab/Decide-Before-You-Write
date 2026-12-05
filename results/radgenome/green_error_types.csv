@@ -1,0 +1,5 @@
+system,false_finding,missing_finding,wrong_location,wrong_severity,false_comparison,missing_comparison,total
+final,3.05,2.948,0.388,0.099,0.055,0.026,6.565
+reg2rg,2.706,3.595,0.33,0.035,0.04,0.041,6.746
+reg2rg_ecc,3.236,3.053,0.463,0.08,0.04,0.03,6.902
+template_edit,3.16,2.981,0.335,0.099,0.035,0.034,6.645

@@ -1,0 +1,8 @@
+volume,report_ready_seconds,explanation_ready_seconds,decode_seconds,consensus_edit_seconds,unknown_findings
+valid_843_a_1,118.951,163.709,6.265,111.978,8
+valid_202_a_1,140.643,190.852,10.779,128.856,11
+valid_1002_a_1,63.629,191.107,6.768,55.891,8
+valid_1161_a_1,49.384,151.056,6.031,42.611,4
+valid_391_a_1,71.092,172.956,6.388,63.907,6
+valid_114_a_1,138.816,234.281,7.852,130.255,9
+valid_1122_a_1,69.083,126.159,6.362,61.892,3

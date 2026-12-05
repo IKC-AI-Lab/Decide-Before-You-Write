@@ -1,0 +1,6 @@
+quantity,median,min,max
+report_ready_seconds,71.092,49.384,140.643
+explanation_ready_seconds,172.956,126.159,234.281
+decode_seconds,6.388,6.031,10.779
+consensus_edit_seconds,63.907,42.611,130.255
+unknown_findings,8.0,3.0,11.0

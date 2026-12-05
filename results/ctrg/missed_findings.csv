@@ -1,0 +1,136 @@
+system,finding,quantity,mean,sd
+final,all,missed,0.6205,0.0
+final,all,silent,0.5411,0.0032
+final,all,denied,0.0794,0.0032
+two_state,all,missed,0.4598,0.0048
+two_state,all,silent,0.3333,0.0032
+two_state,all,denied,0.1265,0.007
+x9_single,all,missed,0.6205,0.0
+x9_single,all,silent,0.5411,0.0032
+x9_single,all,denied,0.0794,0.0032
+x8_na,all,missed,0.2853,0.0
+x8_na,all,silent,0.2059,0.0032
+x8_na,all,denied,0.0794,0.0032
+template_edit,all,missed,0.6205,
+template_edit,all,silent,0.5429,
+template_edit,all,denied,0.0776,
+reg2rg,all,missed,1.241,
+reg2rg,all,silent,0.8421,
+reg2rg,all,denied,0.3989,
+reg2rg_ecc,all,missed,0.6288,
+reg2rg_ecc,all,silent,0.5485,
+reg2rg_ecc,all,denied,0.0803,
+final,Medical material,missed_count[zo_present_not_stated],0.0,0.0
+final,Medical material,missed_count[zo_absent],7.0,0.0
+final,Medical material,missed_count[unknown],3.0,0.0
+final,Arterial wall calcification,missed_count[zo_present_not_stated],0.0,0.0
+final,Arterial wall calcification,missed_count[zo_absent],12.0,0.0
+final,Arterial wall calcification,missed_count[unknown],0.0,0.0
+final,Cardiomegaly,missed_count[zo_present_not_stated],0.0,0.0
+final,Cardiomegaly,missed_count[zo_absent],3.0,0.0
+final,Cardiomegaly,missed_count[unknown],10.0,0.0
+final,Pericardial effusion,missed_count[zo_present_not_stated],0.0,0.0
+final,Pericardial effusion,missed_count[zo_absent],4.0,0.0
+final,Pericardial effusion,missed_count[unknown],0.0,0.0
+final,Coronary artery wall calcification,missed_count[zo_present_not_stated],0.0,0.0
+final,Coronary artery wall calcification,missed_count[zo_absent],8.0,0.0
+final,Coronary artery wall calcification,missed_count[unknown],7.0,0.0
+final,Hiatal hernia,missed_count[zo_present_not_stated],0.0,0.0
+final,Hiatal hernia,missed_count[zo_absent],0.0,0.0
+final,Hiatal hernia,missed_count[unknown],0.0,0.0
+final,Lymphadenopathy,missed_count[zo_present_not_stated],0.0,0.0
+final,Lymphadenopathy,missed_count[zo_absent],19.0,0.0
+final,Lymphadenopathy,missed_count[unknown],17.0,0.0
+final,Emphysema,missed_count[zo_present_not_stated],0.0,0.0
+final,Emphysema,missed_count[zo_absent],5.0,0.0
+final,Emphysema,missed_count[unknown],0.0,0.0
+final,Atelectasis,missed_count[zo_present_not_stated],0.0,0.0
+final,Atelectasis,missed_count[zo_absent],0.0,0.0
+final,Atelectasis,missed_count[unknown],0.0,0.0
+final,Lung nodule,missed_count[zo_present_not_stated],0.0,0.0
+final,Lung nodule,missed_count[zo_absent],0.0,0.0
+final,Lung nodule,missed_count[unknown],31.0,0.0
+final,Lung opacity,missed_count[zo_present_not_stated],0.0,0.0
+final,Lung opacity,missed_count[zo_absent],9.0,0.0
+final,Lung opacity,missed_count[unknown],41.0,0.0
+final,Pulmonary fibrotic sequela,missed_count[zo_present_not_stated],0.0,0.0
+final,Pulmonary fibrotic sequela,missed_count[zo_absent],3.0,0.0
+final,Pulmonary fibrotic sequela,missed_count[unknown],1.0,0.0
+final,Pleural effusion,missed_count[zo_present_not_stated],0.0,0.0
+final,Pleural effusion,missed_count[zo_absent],8.0,0.0
+final,Pleural effusion,missed_count[unknown],4.0,0.0
+final,Mosaic attenuation pattern,missed_count[zo_present_not_stated],0.0,0.0
+final,Mosaic attenuation pattern,missed_count[zo_absent],3.0,0.0
+final,Mosaic attenuation pattern,missed_count[unknown],0.0,0.0
+final,Peribronchial thickening,missed_count[zo_present_not_stated],0.0,0.0
+final,Peribronchial thickening,missed_count[zo_absent],1.0,0.0
+final,Peribronchial thickening,missed_count[unknown],0.0,0.0
+final,Consolidation,missed_count[zo_present_not_stated],0.0,0.0
+final,Consolidation,missed_count[zo_absent],5.0,0.0
+final,Consolidation,missed_count[unknown],6.0,0.0
+final,Bronchiectasis,missed_count[zo_present_not_stated],0.0,0.0
+final,Bronchiectasis,missed_count[zo_absent],9.0,0.0
+final,Bronchiectasis,missed_count[unknown],2.0,0.0
+final,Interlobular septal thickening,missed_count[zo_present_not_stated],0.0,0.0
+final,Interlobular septal thickening,missed_count[zo_absent],4.0,0.0
+final,Interlobular septal thickening,missed_count[unknown],2.0,0.0
+final,total,missed_count[zo_present_not_stated],0.0,0.0
+final,total,missed_count[zo_absent],100.0,0.0
+final,total,missed_count[unknown],124.0,0.0
+two_state,Medical material,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Medical material,missed_count[zo_absent],7.0,0.0
+two_state,Medical material,missed_count[unknown],0.0,0.0
+two_state,Arterial wall calcification,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Arterial wall calcification,missed_count[zo_absent],12.0,0.0
+two_state,Arterial wall calcification,missed_count[unknown],0.0,0.0
+two_state,Cardiomegaly,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Cardiomegaly,missed_count[zo_absent],3.0,0.0
+two_state,Cardiomegaly,missed_count[unknown],0.0,0.0
+two_state,Pericardial effusion,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Pericardial effusion,missed_count[zo_absent],4.0,0.0
+two_state,Pericardial effusion,missed_count[unknown],0.0,0.0
+two_state,Coronary artery wall calcification,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Coronary artery wall calcification,missed_count[zo_absent],8.0,0.0
+two_state,Coronary artery wall calcification,missed_count[unknown],0.0,0.0
+two_state,Hiatal hernia,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Hiatal hernia,missed_count[zo_absent],0.0,0.0
+two_state,Hiatal hernia,missed_count[unknown],0.0,0.0
+two_state,Lymphadenopathy,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Lymphadenopathy,missed_count[zo_absent],33.0,0.0
+two_state,Lymphadenopathy,missed_count[unknown],0.0,0.0
+two_state,Emphysema,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Emphysema,missed_count[zo_absent],5.0,0.0
+two_state,Emphysema,missed_count[unknown],0.0,0.0
+two_state,Atelectasis,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Atelectasis,missed_count[zo_absent],0.0,0.0
+two_state,Atelectasis,missed_count[unknown],0.0,0.0
+two_state,Lung nodule,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Lung nodule,missed_count[zo_absent],7.0,0.0
+two_state,Lung nodule,missed_count[unknown],0.0,0.0
+two_state,Lung opacity,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Lung opacity,missed_count[zo_absent],48.6667,0.5774
+two_state,Lung opacity,missed_count[unknown],0.0,0.0
+two_state,Pulmonary fibrotic sequela,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Pulmonary fibrotic sequela,missed_count[zo_absent],3.0,0.0
+two_state,Pulmonary fibrotic sequela,missed_count[unknown],0.0,0.0
+two_state,Pleural effusion,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Pleural effusion,missed_count[zo_absent],8.0,0.0
+two_state,Pleural effusion,missed_count[unknown],0.0,0.0
+two_state,Mosaic attenuation pattern,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Mosaic attenuation pattern,missed_count[zo_absent],3.0,0.0
+two_state,Mosaic attenuation pattern,missed_count[unknown],0.0,0.0
+two_state,Peribronchial thickening,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Peribronchial thickening,missed_count[zo_absent],1.0,0.0
+two_state,Peribronchial thickening,missed_count[unknown],0.0,0.0
+two_state,Consolidation,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Consolidation,missed_count[zo_absent],10.3333,1.1547
+two_state,Consolidation,missed_count[unknown],0.0,0.0
+two_state,Bronchiectasis,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Bronchiectasis,missed_count[zo_absent],9.0,0.0
+two_state,Bronchiectasis,missed_count[unknown],0.0,0.0
+two_state,Interlobular septal thickening,missed_count[zo_present_not_stated],0.0,0.0
+two_state,Interlobular septal thickening,missed_count[zo_absent],4.0,0.0
+two_state,Interlobular septal thickening,missed_count[unknown],0.0,0.0
+two_state,total,missed_count[zo_present_not_stated],0.0,0.0
+two_state,total,missed_count[zo_absent],166.0,1.7321
+two_state,total,missed_count[unknown],0.0,0.0

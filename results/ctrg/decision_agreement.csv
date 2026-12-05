@@ -1,0 +1,5 @@
+system,split,records,decided,disagree_share,zo_present_z_absent_share,zo_absent_z_present_share
+final,dev,2592,1045,0.0622,0.0278,0.0344
+final,valid,6498,2612,0.0578,0.0291,0.0287
+two_state,dev,2592,1296,0.1883,0.1049,0.0833
+two_state,valid,6498,3249,0.1807,0.0985,0.0822

@@ -1,0 +1,4 @@
+split,rule,theta,claims,flagged,base_rate,sensitivity,specificity,ppv,ppv_over_base
+dev,risk,0.6,765,217,0.3516,0.6394,0.9093,0.7926,2.2541
+valid,label,0.6,1868,613,0.3737,0.6533,0.8658,0.7439,1.9908
+valid,risk,0.6,1868,508,0.3737,0.6203,0.9359,0.8524,2.2811

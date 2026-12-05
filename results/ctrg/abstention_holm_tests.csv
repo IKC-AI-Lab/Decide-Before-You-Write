@@ -1,0 +1,10 @@
+family,candidate,reference,metric,candidate_value,reference_value,delta,ci_low,ci_high,p,p_holm,reject,n_boot
+abstention,final,reg2rg,CE_lab,0.1499,0.0563,0.0936,0.0648,0.1195,0.0,0.0,1,10000
+abstention,final,template_edit,CE_lab,0.1499,0.1593,-0.0095,-0.0254,0.0025,0.2062,0.4124,0,10000
+abstention,reg2rg_ecc,reg2rg,CE_lab,0.1497,0.0563,0.0934,0.0646,0.1194,0.0,0.0,1,10000
+abstention,final,two_state,CE_lab,0.1499,0.1908,-0.0409,-0.0717,-0.0122,0.0068,0.0272,1,10000
+abstention,final,reg2rg,GREEN,0.4673,0.4697,-0.0024,-0.0188,0.0144,0.7712,0.7712,0,10000
+abstention,final,template_edit,GREEN,0.4673,0.4557,0.0116,-0.0001,0.0235,0.0534,0.1602,0,10000
+abstention,final,two_state,GREEN,0.4673,0.4401,0.0272,0.0179,0.0365,0.0,0.0,1,10000
+decision_sources,final,head,CE_lab,0.1499,0.1368,0.0131,0.0038,0.0221,0.0064,0.0064,1,10000
+decision_sources,final,ctclip,CE_lab,0.1499,0.0689,0.081,0.054,0.1063,0.0,0.0,1,10000

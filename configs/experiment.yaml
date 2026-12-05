@@ -1,0 +1,35 @@
+# Which dataset the whole pipeline runs on, and where its files are. Every stage reads this file through
+# src.common.paths (CTERG_CONFIG=<file> picks another one; configs/experiment.local.yaml, git-ignored, wins over this
+# file when it exists). Environment variables CTERG_DATASET, CTERG_DATA_ROOT, CTERG_LABEL_ROOT, CTERG_WORK_ROOT and
+# CTERG_RESOURCES still override the values below. Relative paths are relative to the repository root.
+dataset: radgenome            # radgenome | ctrg
+
+resources: resources          # downloaded third-party files (scripts/00_fetch_resources.sh)
+
+datasets:
+  radgenome:                  # RadGenome-ChestCT + CT-RATE labels (the reported study)
+    data_root: /path/to/RadGenome-ChestCT/dataset                   # train_preprocessed/, valid_preprocessed/, anatomy_mask/, radgenome_files/, ...
+    label_root: /path/to/CT-RATE/dataset/multi_abnormality_labels   # {train,valid}_predicted_labels.csv
+    work_root: work
+    result_suffix: ""
+    dev_ratio: 0.05
+
+  ctrg:                       # CTRG-Chest-548K (1,804 chest CTs with English reports)
+    raw_root: /path/to/CTRG-Chest-548K
+    volumes: CTRG-Chest-548K_volume                      # <id>.nii.gz, 8-bit windowed slices, (z, y, x)
+    reports: baidu/label/chest/chest_report_english.txt  # {"report": [...]} in volume-id order
+    work_root: work_ctrg      # the adapter writes a RadGenome-shaped view of CTRG to <work_root>/dataset
+    # results files end in _ctrg; result_suffix: sets another suffix
+    # test reference: Reg2RG's released region-combined text (resources/reg2rg_ctrg_combined_reports_rm_region_text.csv), as on
+    #   RadGenome; training and dev targets: the reports split into regions by an LLM (python -m src.common.data.ctrg segment)
+    pretrained: work           # the RadGenome work root: its 3D encoder initialises the CTRG encoder (stage 07) and its
+                              #   encoder + anatomy head predict the anatomy-mask targets (stage 05); every image module is then trained on CTRG
+    test_list: configs/ctrg_test_volumes.txt   # Reg2RG's released CTRG test split (361 volumes; resources/reg2rg_ctrg_combined_reports_rm_region_text.csv);
+                                               #   remove for a random split
+    test_ratio: 0.20          # random split when test_list is absent (the CTRG papers use random 80/20)
+    split_seed: 42
+    dev_ratio: 0.10           # development split carved from the training 80% (swap test, ablation dev rows)
+    crop_to_body: false       # off: a controlled dev experiment of the earlier version did not pass its rule;
+                              #   on = in-plane crop to the body, the framing of the RadGenome volumes (CTRG keeps the whole
+                              #   reconstruction field with table and burned-in text)
+    window: {level: -500, width: 1500}   # the lung window the 8-bit slices were exported with (to approximate HU)

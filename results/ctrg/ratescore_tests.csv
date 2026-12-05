@@ -1,0 +1,7 @@
+candidate,reference,seed,delta,ci_low,ci_high
+final,reg2rg,42,0.0132,0.0063,0.02
+final,reg2rg,7,0.014,0.007,0.0209
+final,reg2rg,123,0.0151,0.0083,0.0219
+final,template_edit,42,0.0001,-0.0029,0.003
+final,template_edit,7,0.0008,-0.0018,0.0034
+final,template_edit,123,0.002,-0.0013,0.0052

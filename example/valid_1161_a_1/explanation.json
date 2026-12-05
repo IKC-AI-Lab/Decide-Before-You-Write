@@ -1,0 +1,1115 @@
+{
+ "volume": "valid_1161_a_1",
+ "evidence_source": "valid_1161_a_1",
+ "margin": 0.1,
+ "note": "GEM is an optional explanation layer applied after scoring. Its labels describe agreement between report sentences and the model's own evidence, not clinical correctness.",
+ "label_counts": {
+  "supported": 16,
+  "weakly_supported": 0,
+  "contradicted": 0,
+  "unsupported": 0,
+  "contextual": 10
+ },
+ "sentences": [
+  {
+   "index": 1,
+   "text": "Sequelae changes are observed at the apical level.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Pulmonary fibrotic sequela",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.9324339032173157,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "honeycomb lung suggests usual interstitial pneumonia",
+       "relation": "suggests",
+       "sources": [
+        "expertddx",
+        "hrct_fundamentals"
+       ]
+      },
+      {
+       "text": "honeycomb lung is associated with Advanced fibrosis",
+       "relation": "associated_with",
+       "sources": [
+        "hrct_fundamentals"
+       ]
+      },
+      {
+       "text": "honeycomb lung is in the differential of usual interstitial pneumonia",
+       "relation": "differential_of",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Sliding type hiatal hernia was observed at the lower end of the esophagus.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Hiatal hernia",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.8468562364578247,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": []
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Calcific atheroma plaques are observed in the coronary arteries.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Coronary artery wall calcification",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.7661333680152893,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "ischemic cardiomyopathy is associated with coronary artery disease",
+       "relation": "associated_with",
+       "sources": [
+        "di_cardiovascular"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "No upper abdominal free fluid-collection was detected in the sections.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 5,
+   "text": "No pathological wall thickness increase was observed in the esophagus within the sections.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 6,
+   "text": "There is a sliding type hiatal hernia at the lower end of the esophagus.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Hiatal hernia",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.8468562364578247,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": []
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "As far as can be observed: Heart contour and size are normal.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 8,
+   "text": "When examined in the lung parenchyma window; There are minimal emphysematous changes in both lungs.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Emphysema",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.9340354800224304,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "Combined Pulmonary Fibrosis and Emphysema suggests honeycomb lung",
+       "relation": "suggests",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "bullous emphysema is associated with chronic obstructive pulmonary disease",
+       "relation": "associated_with",
+       "sources": [
+        "grainger"
+       ]
+      },
+      {
+       "text": "local emphysema is in the differential of pneumothorax",
+       "relation": "differential_of",
+       "sources": [
+        "grainger"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Bilateral peribronchial thickenings were observed.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Peribronchial thickening",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.832740306854248,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "cystic fibrosis suggests bronchial wall thickening",
+       "relation": "suggests",
+       "sources": [
+        "grainger"
+       ]
+      },
+      {
+       "text": "sarcoidosis is associated with bronchial wall thickening",
+       "relation": "associated_with",
+       "sources": [
+        "dx_radiology_chest"
+       ]
+      },
+      {
+       "text": "sarcoidosis suggests peribronchovascular honeycombing",
+       "relation": "suggests",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "There are millimetric nonspecific nodules in both lungs.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Lung nodule",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.9729679822921753,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": {
+      "anatomy": "lung",
+      "state": "present",
+      "calibrated_probability": 0.8860371112823486,
+      "threshold": 0.4690000116825104,
+      "agrees": true
+     },
+     "knowledge": [
+      {
+       "text": "Additional pulmonary nodules suggests metastatic disease",
+       "relation": "suggests",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "Cryptococcosis is associated with pulmonary nodule",
+       "relation": "associated_with",
+       "sources": [
+        "dx_radiology_chest"
+       ]
+      },
+      {
+       "text": "perilymphatic nodules is in the differential of sarcoidosis",
+       "relation": "differential_of",
+       "sources": [
+        "core_radiology"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "There are sometimes linear atelectasis in both lungs.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Atelectasis",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.7569831013679504,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "left pleural effusion is associated with left lower lobe collapse",
+       "relation": "associated_with",
+       "sources": [
+        "cxr_made_easy"
+       ]
+      },
+      {
+       "text": "pneumothorax is in the differential of Relaxation atelectasis",
+       "relation": "differential_of",
+       "sources": [
+        "chest_case_atlas"
+       ]
+      },
+      {
+       "text": "middle and right lower lobe atelectasis is associated with intrinsic bronchiectasis",
+       "relation": "associated_with",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "There is minimal bronchiectasis in the central parts of both lungs.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Bronchiectasis",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.6713539361953735,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "bronchiectasis suggests air trapping",
+       "relation": "suggests",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "mucus plugging is associated with bronchiectasis",
+       "relation": "associated_with",
+       "sources": [
+        "dx_radiology_chest"
+       ]
+      },
+      {
+       "text": "cystic fibrosis is in the differential of Other Causes of Bronchiectasis",
+       "relation": "differential_of",
+       "sources": [
+        "chest_case_atlas"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "No mass or infiltrative lesion was detected in both lungs.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Lung opacity",
+     "polarity": "absent",
+     "evidence_state": "absent",
+     "calibrated_probability": 0.2510214149951935,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": []
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "The outlook is consistent with Covid-19 pneumonia.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Medical material",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.8293495178222656,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": []
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Calcific atheroma plaques are observed in the aorta and coronary arteries.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Arterial wall calcification",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.877876341342926,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "atherosclerosis is associated with renal artery stenosis",
+       "relation": "associated_with",
+       "sources": [
+        "di_cardiovascular"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "There are short lymph nodes less than 1 cm in diameter in the mediastinum and hilar regions.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Lymphadenopathy",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.781848132610321,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": {
+      "anatomy": "mediastinal tissue",
+      "state": "present",
+      "calibrated_probability": 0.44160452485084534,
+      "threshold": 0.22300000488758087,
+      "agrees": true
+     },
+     "knowledge": [
+      {
+       "text": "mediastinal lymphadenopathy suggests sarcoidosis",
+       "relation": "suggests",
+       "sources": [
+        "cxr_made_easy"
+       ]
+      },
+      {
+       "text": "pulmonary edema is associated with lymphadenopathy",
+       "relation": "associated_with",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "lymphadenopathy is in the differential of Recurrent Lymphoma",
+       "relation": "differential_of",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Mediastinal structures cannot be evaluated optimally because contrast material is not given.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "limitation",
+   "claims": []
+  },
+  {
+   "index": 18,
+   "text": "No lytic-destructive lesions were detected in the bone structures within the sections.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 19,
+   "text": "Atheroma plaques are observed in the aorta and coronary arteries.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "other",
+   "claims": []
+  },
+  {
+   "index": 20,
+   "text": "The widths of the mediastinal main vascular structures are normal.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 21,
+   "text": "There are calcific atheroma plaques in the aorta and coronary arteries.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Arterial wall calcification",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.877876341342926,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "atherosclerosis is associated with renal artery stenosis",
+       "relation": "associated_with",
+       "sources": [
+        "di_cardiovascular"
+       ]
+      }
+     ]
+    },
+    {
+     "finding": "Coronary artery wall calcification",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.7661333680152893,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "ischemic cardiomyopathy is associated with coronary artery disease",
+       "relation": "associated_with",
+       "sources": [
+        "di_cardiovascular"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "No pleural or pericardial effusion was detected.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Pericardial effusion",
+     "polarity": "absent",
+     "evidence_state": "absent",
+     "calibrated_probability": 0.18950720131397247,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": []
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "text": "No occlusive pathology was detected in the trachea and both main bronchi.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 24,
+   "text": "Trachea and both main bronchi are normal.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 25,
+   "text": "The neural foramina are open.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "other",
+   "claims": []
+  }
+ ],
+ "evidence_present_not_mentioned": [],
+ "sources": {
+  "chest_case_atlas": "Chest Imaging Case Atlas, 2nd ed.",
+  "core_radiology": "Core Radiology: A Visual Approach to Diagnostic Imaging (Shi), 2nd ed. (2021)",
+  "cxr_made_easy": "Chest X-Ray Made Easy, 4th ed.",
+  "di_cardiovascular": "Diagnostic Imaging: Cardiovascular, 2nd ed.",
+  "dx_radiology_chest": "Diagnostic Radiology: Chest and Cardiovascular Imaging, 3rd ed.",
+  "expertddx": "ExpertDDx: Chest (Carter), 2nd ed. (2020)",
+  "grainger": "Grainger & Allison's Diagnostic Radiology, 7th ed. (2021)",
+  "hrct_fundamentals": "Fundamentals of High-Resolution Lung CT: Common Findings, Common Patterns, Common Diseases and Differential Diagnosis, 2nd ed."
+ },
+ "rag": {
+  "model": "local-llm",
+  "prompt_hash": "7bcd0f79aa0717d1",
+  "context": {
+   "E1": {
+    "finding": "Pulmonary fibrotic sequela",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.9324339032173157,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K1": {
+    "text": "honeycomb lung suggests usual interstitial pneumonia",
+    "sources": [
+     "expertddx",
+     "hrct_fundamentals"
+    ]
+   },
+   "K2": {
+    "text": "honeycomb lung is associated with Advanced fibrosis",
+    "sources": [
+     "hrct_fundamentals"
+    ]
+   },
+   "K3": {
+    "text": "honeycomb lung is in the differential of usual interstitial pneumonia",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "E2": {
+    "finding": "Hiatal hernia",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.8468562364578247,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "E3": {
+    "finding": "Coronary artery wall calcification",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.7661333680152893,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K4": {
+    "text": "ischemic cardiomyopathy is associated with coronary artery disease",
+    "sources": [
+     "di_cardiovascular"
+    ]
+   },
+   "E4": {
+    "finding": "Hiatal hernia",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.8468562364578247,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "E5": {
+    "finding": "Emphysema",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.9340354800224304,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K5": {
+    "text": "Combined Pulmonary Fibrosis and Emphysema suggests honeycomb lung",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "K6": {
+    "text": "bullous emphysema is associated with chronic obstructive pulmonary disease",
+    "sources": [
+     "grainger"
+    ]
+   },
+   "K7": {
+    "text": "local emphysema is in the differential of pneumothorax",
+    "sources": [
+     "grainger"
+    ]
+   },
+   "E6": {
+    "finding": "Peribronchial thickening",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.832740306854248,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K8": {
+    "text": "cystic fibrosis suggests bronchial wall thickening",
+    "sources": [
+     "grainger"
+    ]
+   },
+   "K9": {
+    "text": "sarcoidosis is associated with bronchial wall thickening",
+    "sources": [
+     "dx_radiology_chest"
+    ]
+   },
+   "K10": {
+    "text": "sarcoidosis suggests peribronchovascular honeycombing",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "E7": {
+    "finding": "Lung nodule",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.9729679822921753,
+    "threshold": 0.5,
+    "report_says": "present",
+    "region": {
+     "anatomy": "lung",
+     "state": "present",
+     "calibrated_probability": 0.8860371112823486,
+     "threshold": 0.4690000116825104,
+     "agrees": true
+    }
+   },
+   "K11": {
+    "text": "Additional pulmonary nodules suggests metastatic disease",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "K12": {
+    "text": "Cryptococcosis is associated with pulmonary nodule",
+    "sources": [
+     "dx_radiology_chest"
+    ]
+   },
+   "K13": {
+    "text": "perilymphatic nodules is in the differential of sarcoidosis",
+    "sources": [
+     "core_radiology"
+    ]
+   },
+   "E8": {
+    "finding": "Atelectasis",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.7569831013679504,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K14": {
+    "text": "left pleural effusion is associated with left lower lobe collapse",
+    "sources": [
+     "cxr_made_easy"
+    ]
+   },
+   "K15": {
+    "text": "pneumothorax is in the differential of Relaxation atelectasis",
+    "sources": [
+     "chest_case_atlas"
+    ]
+   },
+   "K16": {
+    "text": "middle and right lower lobe atelectasis is associated with intrinsic bronchiectasis",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "E9": {
+    "finding": "Bronchiectasis",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.6713539361953735,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K17": {
+    "text": "bronchiectasis suggests air trapping",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "K18": {
+    "text": "mucus plugging is associated with bronchiectasis",
+    "sources": [
+     "dx_radiology_chest"
+    ]
+   },
+   "K19": {
+    "text": "cystic fibrosis is in the differential of Other Causes of Bronchiectasis",
+    "sources": [
+     "chest_case_atlas"
+    ]
+   },
+   "E10": {
+    "finding": "Lung opacity",
+    "label": "supported",
+    "evidence_state": "absent",
+    "calibrated_probability": 0.2510214149951935,
+    "threshold": 0.5,
+    "report_says": "absent"
+   },
+   "E11": {
+    "finding": "Medical material",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.8293495178222656,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "E12": {
+    "finding": "Arterial wall calcification",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.877876341342926,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K20": {
+    "text": "atherosclerosis is associated with renal artery stenosis",
+    "sources": [
+     "di_cardiovascular"
+    ]
+   },
+   "E13": {
+    "finding": "Lymphadenopathy",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.781848132610321,
+    "threshold": 0.5,
+    "report_says": "present",
+    "region": {
+     "anatomy": "mediastinal tissue",
+     "state": "present",
+     "calibrated_probability": 0.44160452485084534,
+     "threshold": 0.22300000488758087,
+     "agrees": true
+    }
+   },
+   "K21": {
+    "text": "mediastinal lymphadenopathy suggests sarcoidosis",
+    "sources": [
+     "cxr_made_easy"
+    ]
+   },
+   "K22": {
+    "text": "pulmonary edema is associated with lymphadenopathy",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "K23": {
+    "text": "lymphadenopathy is in the differential of Recurrent Lymphoma",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "E14": {
+    "finding": "Arterial wall calcification",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.877876341342926,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "E15": {
+    "finding": "Coronary artery wall calcification",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.7661333680152893,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "E16": {
+    "finding": "Pericardial effusion",
+    "label": "supported",
+    "evidence_state": "absent",
+    "calibrated_probability": 0.18950720131397247,
+    "threshold": 0.5,
+    "report_says": "absent"
+   }
+  },
+  "explanations": [
+   {
+    "sentence_index": 1,
+    "source": "llm",
+    "text": "Pulmonary fibrotic sequela is present with a calibrated probability of 0.932, well above the 0.5 threshold [E1]. Honeycomb lung is associated with advanced fibrosis, providing context for fibrotic sequelae [K2].",
+    "citations": [
+     "E1",
+     "K2"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Pulmonary fibrotic sequela is present with a calibrated probability of 0.932, well above the 0.5 threshold [E1]. Honeycomb lung is associated with advanced fibrosis, providing context for fibrotic sequelae [K2].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 2,
+    "source": "llm",
+    "text": "Hiatal hernia is present with a calibrated probability of 0.847, above the 0.5 threshold [E2].",
+    "citations": [
+     "E2"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Hiatal hernia is present with a calibrated probability of 0.847, above the 0.5 threshold [E2].",
+    "statements": 1,
+    "statements_cited": 1,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 3,
+    "source": "llm",
+    "text": "Coronary artery wall calcification is present with a calibrated probability of 0.766, above the 0.5 threshold [E3]. Ischemic cardiomyopathy is associated with coronary artery disease, providing clinical context [K4].",
+    "citations": [
+     "E3",
+     "K4"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Coronary artery wall calcification is present with a calibrated probability of 0.766, above the 0.5 threshold [E3]. Ischemic cardiomyopathy is associated with coronary artery disease, providing clinical context [K4].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 6,
+    "source": "llm",
+    "text": "Hiatal hernia is present with a calibrated probability of 0.847, above the 0.5 threshold [E4].",
+    "citations": [
+     "E4"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Hiatal hernia is present with a calibrated probability of 0.847, above the 0.5 threshold [E4].",
+    "statements": 1,
+    "statements_cited": 1,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 8,
+    "source": "llm",
+    "text": "Emphysema is present with a calibrated probability of 0.934, well above the 0.5 threshold [E5]. Bullous emphysema is associated with chronic obstructive pulmonary disease [K6].",
+    "citations": [
+     "E5",
+     "K6"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Emphysema is present with a calibrated probability of 0.934, well above the 0.5 threshold [E5]. Bullous emphysema is associated with chronic obstructive pulmonary disease [K6].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 9,
+    "source": "llm",
+    "text": "Peribronchial thickening is present with a calibrated probability of 0.833, above the 0.5 threshold [E6]. Sarcoidosis is associated with bronchial wall thickening, providing differential context [K9].",
+    "citations": [
+     "E6",
+     "K9"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Peribronchial thickening is present with a calibrated probability of 0.833, above the 0.5 threshold [E6]. Sarcoidosis is associated with bronchial wall thickening, providing differential context [K9].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 10,
+    "source": "llm",
+    "text": "Lung nodule is present with a calibrated probability of 0.973, well above the 0.5 threshold [E7]. Perilymphatic nodules are in the differential of sarcoidosis [K13].",
+    "citations": [
+     "E7",
+     "K13"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Lung nodule is present with a calibrated probability of 0.973, well above the 0.5 threshold [E7]. Perilymphatic nodules are in the differential of sarcoidosis [K13].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 11,
+    "source": "llm",
+    "text": "Atelectasis is present with a calibrated probability of 0.757, above the 0.5 threshold [E8]. Middle and right lower lobe atelectasis is associated with intrinsic bronchiectasis [K16].",
+    "citations": [
+     "E8",
+     "K16"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Atelectasis is present with a calibrated probability of 0.757, above the 0.5 threshold [E8]. Middle and right lower lobe atelectasis is associated with intrinsic bronchiectasis [K16].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 12,
+    "source": "llm",
+    "text": "Bronchiectasis is present with a calibrated probability of 0.671, above the 0.5 threshold [E9]. Bronchiectasis suggests air trapping [K17].",
+    "citations": [
+     "E9",
+     "K17"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Bronchiectasis is present with a calibrated probability of 0.671, above the 0.5 threshold [E9]. Bronchiectasis suggests air trapping [K17].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 13,
+    "source": "llm",
+    "text": "Lung opacity is not present, with a calibrated probability of 0.251, below the 0.5 threshold [E10].",
+    "citations": [
+     "E10"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Lung opacity is not present, with a calibrated probability of 0.251, below the 0.5 threshold [E10].",
+    "statements": 1,
+    "statements_cited": 1,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 14,
+    "source": "llm",
+    "text": "Medical material is present with a calibrated probability of 0.829, above the 0.5 threshold [E11].",
+    "citations": [
+     "E11"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Medical material is present with a calibrated probability of 0.829, above the 0.5 threshold [E11].",
+    "statements": 1,
+    "statements_cited": 1,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 15,
+    "source": "llm",
+    "text": "Arterial wall calcification is present with a calibrated probability of 0.878, above the 0.5 threshold [E12]. Atherosclerosis is associated with renal artery stenosis, providing broader vascular context [K20].",
+    "citations": [
+     "E12",
+     "K20"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Arterial wall calcification is present with a calibrated probability of 0.878, above the 0.5 threshold [E12]. Atherosclerosis is associated with renal artery stenosis, providing broader vascular context [K20].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 16,
+    "source": "llm",
+    "text": "Lymphadenopathy is present with a calibrated probability of 0.782, above the 0.5 threshold [E13]. Mediastinal lymphadenopathy suggests sarcoidosis, providing differential context [K21].",
+    "citations": [
+     "E13",
+     "K21"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Lymphadenopathy is present with a calibrated probability of 0.782, above the 0.5 threshold [E13]. Mediastinal lymphadenopathy suggests sarcoidosis, providing differential context [K21].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 21,
+    "source": "llm",
+    "text": "Arterial wall calcification is present with a calibrated probability of 0.878, and coronary artery wall calcification is present with a calibrated probability of 0.766, both above the 0.5 threshold [E14, E15]. Atherosclerosis is associated with renal artery stenosis [K20].",
+    "citations": [
+     "E14",
+     "E15",
+     "K20"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Arterial wall calcification is present with a calibrated probability of 0.878, and coronary artery wall calcification is present with a calibrated probability of 0.766, both above the 0.5 threshold [E14, E15]. Atherosclerosis is associated with renal artery stenosis [K20].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 22,
+    "source": "llm",
+    "text": "Pericardial effusion is not present, with a calibrated probability of 0.190, below the 0.5 threshold [E16].",
+    "citations": [
+     "E16"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Pericardial effusion is not present, with a calibrated probability of 0.190, below the 0.5 threshold [E16].",
+    "statements": 1,
+    "statements_cited": 1,
+    "cites_own_evidence": true
+   }
+  ],
+  "parse_ok": true,
+  "summary_reasons": [],
+  "summary_source": "llm",
+  "summary": "The CT report describes multiple pulmonary findings including fibrotic sequelae, emphysema, bronchiectasis, peribronchial thickening, and nonspecific nodules, along with cardiovascular calcifications and a hiatal hernia [E1, E5, E9, E3, E2]. No mass, infiltrative lesion, or pericardial effusion was detected [E10, E16]."
+ }
+}

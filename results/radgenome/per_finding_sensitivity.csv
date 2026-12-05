@@ -1,0 +1,25 @@
+system,finding,sensitivity,ci_low,ci_high,positives
+final,Lung nodule,0.4986,0.4588,0.5374,704
+final,Lymphadenopathy,0.5251,0.4706,0.5787,398
+final,Pleural effusion,0.7989,0.7371,0.8549,189
+final,Consolidation,0.7517,0.6967,0.8033,298
+final,Lung opacity,0.7624,0.7258,0.7974,606
+final,Pericardial effusion,0.4091,0.3055,0.5118,110
+two_state,Lung nodule,0.892,0.869,0.9142,704
+two_state,Lymphadenopathy,0.6784,0.6282,0.7243,398
+two_state,Pleural effusion,0.8007,0.7399,0.8562,189
+two_state,Consolidation,0.8154,0.7664,0.8597,298
+two_state,Lung opacity,0.7871,0.7516,0.8209,606
+two_state,Pericardial effusion,0.6091,0.5045,0.7065,110
+reg2rg,Lung nodule,0.4844,0.4483,0.5217,704
+reg2rg,Lymphadenopathy,0.0603,0.0378,0.0842,398
+reg2rg,Pleural effusion,0.1429,0.0938,0.196,189
+reg2rg,Consolidation,0.0805,0.048,0.1174,298
+reg2rg,Lung opacity,0.1931,0.1603,0.2274,606
+reg2rg,Pericardial effusion,0.0091,0.0,0.0306,110
+x8_na,Lung nodule,1.0,1.0,1.0,704
+x8_na,Lymphadenopathy,1.0,1.0,1.0,398
+x8_na,Pleural effusion,0.963,0.933,0.9882,189
+x8_na,Consolidation,0.9698,0.9468,0.9895,298
+x8_na,Lung opacity,0.9934,0.9863,0.9984,606
+x8_na,Pericardial effusion,0.8727,0.8017,0.9358,110

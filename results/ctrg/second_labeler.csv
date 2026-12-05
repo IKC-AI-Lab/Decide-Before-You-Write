@@ -1,0 +1,38 @@
+split,quantity,value,sd_or_ci_low,ci_high
+dev,qwen_vs_official_macro_f1,0.5066,,
+dev,radbert_vs_official_macro_f1,0.7453,,
+dev,kappa_qwen_radbert_pooled,0.656,,
+valid,ce_lab2[final#42],0.1576,,
+valid,ce_lab2[final#7],0.1646,,
+valid,ce_lab2[final#123],0.1607,,
+valid,ce_lab2[two_state],0.1918,,
+valid,ce_lab2[head],0.1561,,
+valid,ce_lab2[ctclip],0.086,,
+valid,ce_lab2[x8_na],0.1556,,
+valid,ce_lab2[template_edit],0.1642,,
+valid,ce_lab2[reg2rg],0.0762,,
+valid,ce_lab2[reg2rg_ecc],0.1606,,
+valid,ce_lab2_mean[final],0.161,0.0035,
+valid,ce_lab2_mean[two_state],0.1918,,
+valid,ce_lab2_mean[head],0.1561,,
+valid,ce_lab2_mean[ctclip],0.086,,
+valid,ce_lab2_mean[x8_na],0.1556,,
+valid,ce_lab2_mean[template_edit],0.1642,,
+valid,ce_lab2_mean[reg2rg],0.0762,,
+valid,ce_lab2_mean[reg2rg_ecc],0.1606,,
+valid,delta[final - reg2rg][seed42],0.0813,0.0522,0.1091
+valid,delta[final - reg2rg][seed7],0.0883,0.0551,0.12
+valid,delta[final - reg2rg][seed123],0.0845,0.0547,0.1124
+valid,delta[final - reg2rg][mean],0.0847,,
+valid,delta[final - template_edit][seed42],-0.0067,-0.0229,0.006
+valid,delta[final - template_edit][seed7],0.0003,-0.0176,0.0173
+valid,delta[final - template_edit][seed123],-0.0035,-0.019,0.008
+valid,delta[final - template_edit][mean],-0.0033,,
+valid,delta[final - two_state][seed42],-0.0343,-0.0579,-0.0109
+valid,delta[final - two_state][seed7],-0.0272,-0.0541,0.0003
+valid,delta[final - two_state][seed123],-0.0311,-0.0555,-0.0072
+valid,delta[final - two_state][mean],-0.0309,,
+valid,delta[final - ctclip][seed42],0.0716,0.0478,0.0957
+valid,delta[final - ctclip][seed7],0.0786,0.0522,0.1041
+valid,delta[final - ctclip][seed123],0.0748,0.0506,0.0992
+valid,delta[final - ctclip][mean],0.075,,

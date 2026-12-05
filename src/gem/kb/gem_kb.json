@@ -1,0 +1,1100 @@
+{
+ "schema": "ergm-kb/1",
+ "origin": "author-built relation graph over radiology textbooks; relation level only, no book text",
+ "sources": {
+  "expertddx": "ExpertDDx: Chest (Carter), 2nd ed. (2020)",
+  "grainger": "Grainger & Allison's Diagnostic Radiology, 7th ed. (2021)",
+  "core_radiology": "Core Radiology: A Visual Approach to Diagnostic Imaging (Shi), 2nd ed. (2021)",
+  "dx_radiology_chest": "Diagnostic Radiology: Chest and Cardiovascular Imaging, 3rd ed.",
+  "hrct_fundamentals": "Fundamentals of High-Resolution Lung CT: Common Findings, Common Patterns, Common Diseases and Differential Diagnosis, 2nd ed.",
+  "chest_case_atlas": "Chest Imaging Case Atlas, 2nd ed.",
+  "chest_diseases": "Radiology of Chest Diseases, 3rd ed.",
+  "cxr_made_easy": "Chest X-Ray Made Easy, 4th ed.",
+  "di_cardiovascular": "Diagnostic Imaging: Cardiovascular, 2nd ed."
+ },
+ "findings": {
+  "Medical material": [],
+  "Arterial wall calcification": [
+   {
+    "s": "atherosclerosis",
+    "r": "associated_with",
+    "o": "renal artery stenosis",
+    "src": [
+     "di_cardiovascular"
+    ]
+   }
+  ],
+  "Cardiomegaly": [
+   {
+    "s": "atrial septal defect",
+    "r": "suggests",
+    "o": "Cardiomegaly",
+    "src": [
+     "chest_diseases"
+    ]
+   },
+   {
+    "s": "interstitial edema",
+    "r": "associated_with",
+    "o": "cardiomegaly",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "hilum overlay sign",
+    "r": "differential_of",
+    "o": "Cardiomegaly",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   },
+   {
+    "s": "cardiac enlargement",
+    "r": "supports",
+    "o": "pulmonary arterial hypertension",
+    "src": [
+     "grainger"
+    ]
+   },
+   {
+    "s": "cardiomegaly",
+    "r": "excludes",
+    "o": "cardiogenic edema",
+    "src": [
+     "di_cardiovascular"
+    ]
+   },
+   {
+    "s": "anteroposterior projection",
+    "r": "suggests",
+    "o": "cardiomegaly (apparent)",
+    "src": [
+     "cxr_made_easy"
+    ]
+   },
+   {
+    "s": "Coarctation of the Aorta",
+    "r": "associated_with",
+    "o": "Cardiomegaly",
+    "src": [
+     "grainger"
+    ]
+   },
+   {
+    "s": "global cardiomegaly",
+    "r": "differential_of",
+    "o": "pericardial effusion",
+    "src": [
+     "chest_case_atlas"
+    ]
+   },
+   {
+    "s": "aortic regurgitation",
+    "r": "associated_with",
+    "o": "heart enlargement",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   },
+   {
+    "s": "Endocardial Cushion Defect",
+    "r": "associated_with",
+    "o": "Cardiomegaly",
+    "src": [
+     "di_cardiovascular"
+    ]
+   }
+  ],
+  "Pericardial effusion": [
+   {
+    "s": "Oreo cookie sign",
+    "r": "suggests",
+    "o": "pericardial effusion",
+    "src": [
+     "chest_case_atlas"
+    ]
+   },
+   {
+    "s": "uremia",
+    "r": "associated_with",
+    "o": "pericardial effusion",
+    "src": [
+     "chest_case_atlas"
+    ]
+   },
+   {
+    "s": "Absent Pericardium",
+    "r": "differential_of",
+    "o": "pericardial effusion",
+    "src": [
+     "di_cardiovascular"
+    ]
+   },
+   {
+    "s": "water bottle sign",
+    "r": "suggests",
+    "o": "pericardial effusion",
+    "src": [
+     "chest_case_atlas"
+    ]
+   },
+   {
+    "s": "pericardial effusion",
+    "r": "associated_with",
+    "o": "lymphoma",
+    "src": [
+     "di_cardiovascular"
+    ]
+   },
+   {
+    "s": "pericardial effusion",
+    "r": "differential_of",
+    "o": "cardiac malignancy",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Malignant pericardial effusion",
+    "r": "suggests",
+    "o": "metastatic disease",
+    "src": [
+     "di_cardiovascular"
+    ]
+   },
+   {
+    "s": "pericardial effusion",
+    "r": "associated_with",
+    "o": "Myokarditis",
+    "src": [
+     "di_cardiovascular"
+    ]
+   },
+   {
+    "s": "global cardiomegaly",
+    "r": "differential_of",
+    "o": "pericardial effusion",
+    "src": [
+     "chest_case_atlas"
+    ]
+   },
+   {
+    "s": "pericardial effusion",
+    "r": "suggests",
+    "o": "Oreo cookie sign on lateral chest radiograph",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Cardiac Myxoma",
+    "r": "associated_with",
+    "o": "pericardial effusion",
+    "src": [
+     "grainger"
+    ]
+   },
+   {
+    "s": "Left Ventricular Free Wall Rupture",
+    "r": "differential_of",
+    "o": "pericardial effusion",
+    "src": [
+     "di_cardiovascular"
+    ]
+   }
+  ],
+  "Coronary artery wall calcification": [
+   {
+    "s": "ischemic cardiomyopathy",
+    "r": "associated_with",
+    "o": "coronary artery disease",
+    "src": [
+     "di_cardiovascular"
+    ]
+   }
+  ],
+  "Hiatal hernia": [],
+  "Lymphadenopathy": [
+   {
+    "s": "mediastinal lymphadenopathy",
+    "r": "suggests",
+    "o": "sarcoidosis",
+    "src": [
+     "cxr_made_easy"
+    ]
+   },
+   {
+    "s": "pulmonary edema",
+    "r": "associated_with",
+    "o": "lymphadenopathy",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "lymphadenopathy",
+    "r": "differential_of",
+    "o": "Recurrent Lymphoma",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "tuberculosis",
+    "r": "suggests",
+    "o": "calcified mediastinal and hilar lymph nodes",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "sarcoidosis",
+    "r": "associated_with",
+    "o": "hilar lymphadenopathy",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "tuberculosis",
+    "r": "differential_of",
+    "o": "Lymphadenopathy (multiple stations)",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "coalescent left prevascular lymphadenopathy",
+    "r": "suggests",
+    "o": "Hodgkin lymphoma",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "lymphoma",
+    "r": "associated_with",
+    "o": "mediastinal lymphadenopathy",
+    "src": [
+     "grainger"
+    ]
+   },
+   {
+    "s": "coalescent prevascular lymphadenopathy",
+    "r": "differential_of",
+    "o": "Hodgkin lymphoma",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Solitary pulmonary nodule with lymphadenopathy",
+    "r": "suggests",
+    "o": "Endemic fungal infection or Cryptococcus",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "sarcoidosis",
+    "r": "associated_with",
+    "o": "lymph node calcification",
+    "src": [
+     "core_radiology"
+    ]
+   },
+   {
+    "s": "calcified hilar and mediastinal lymph nodes and small calcified lung nodules",
+    "r": "differential_of",
+    "o": "tuberculosis",
+    "src": [
+     "expertddx"
+    ]
+   }
+  ],
+  "Emphysema": [
+   {
+    "s": "Combined Pulmonary Fibrosis and Emphysema",
+    "r": "suggests",
+    "o": "honeycomb lung",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "bullous emphysema",
+    "r": "associated_with",
+    "o": "chronic obstructive pulmonary disease",
+    "src": [
+     "grainger"
+    ]
+   },
+   {
+    "s": "local emphysema",
+    "r": "differential_of",
+    "o": "pneumothorax",
+    "src": [
+     "grainger"
+    ]
+   }
+  ],
+  "Atelectasis": [
+   {
+    "s": "left pleural effusion",
+    "r": "associated_with",
+    "o": "left lower lobe collapse",
+    "src": [
+     "cxr_made_easy"
+    ]
+   },
+   {
+    "s": "pneumothorax",
+    "r": "differential_of",
+    "o": "Relaxation atelectasis",
+    "src": [
+     "chest_case_atlas"
+    ]
+   },
+   {
+    "s": "middle and right lower lobe atelectasis",
+    "r": "associated_with",
+    "o": "intrinsic bronchiectasis",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "complete right lung atelectasis",
+    "r": "associated_with",
+    "o": "massive malignant pleural effusion",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "atelectasis",
+    "r": "associated_with",
+    "o": "greater enhancement on contrast CT compared to consolidation",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   }
+  ],
+  "Lung nodule": [
+   {
+    "s": "Additional pulmonary nodules",
+    "r": "suggests",
+    "o": "metastatic disease",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Cryptococcosis",
+    "r": "associated_with",
+    "o": "pulmonary nodule",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   },
+   {
+    "s": "perilymphatic nodules",
+    "r": "differential_of",
+    "o": "sarcoidosis",
+    "src": [
+     "core_radiology"
+    ]
+   },
+   {
+    "s": "multiple pulmonary nodules with variable size",
+    "r": "suggests",
+    "o": "neoplastic origin",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   },
+   {
+    "s": "perilymphatic nodules",
+    "r": "associated_with",
+    "o": "sarcoidosis",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   },
+   {
+    "s": "centrilobular micronodules",
+    "r": "differential_of",
+    "o": "tuberculosis",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Tracheobronchial Papillomatosis",
+    "r": "suggests",
+    "o": "multilobulated pulmonary nodules",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "sarcoidosis",
+    "r": "associated_with",
+    "o": "perilymphatic micronodules",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Perilymphatic micronodules with coalescence (galaxy sign)",
+    "r": "differential_of",
+    "o": "sarcoidosis",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "small pulmonary nodules (present)",
+    "r": "suggests",
+    "o": "Pulmonary Langerhans' Cell Histiocytosis",
+    "src": [
+     "chest_case_atlas"
+    ]
+   },
+   {
+    "s": "calcified hilar and mediastinal lymph nodes and small calcified lung nodules",
+    "r": "differential_of",
+    "o": "tuberculosis",
+    "src": [
+     "expertddx"
+    ]
+   }
+  ],
+  "Lung opacity": [
+   {
+    "s": "ground-glass opacity",
+    "r": "suggests",
+    "o": "pneumonia",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Siderosis",
+    "r": "associated_with",
+    "o": "ground-glass opacity",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "viral pneumonia",
+    "r": "differential_of",
+    "o": "ground-glass opacity",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "ground-glass opacity",
+    "r": "supports",
+    "o": "Hypersensitivity Pneumonitis",
+    "src": [
+     "chest_case_atlas"
+    ]
+   },
+   {
+    "s": "ground-glass opacity",
+    "r": "suggests",
+    "o": "pulmonary edema",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "viral infection",
+    "r": "associated_with",
+    "o": "ground-glass opacity",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "Diffuse ground-glass opacity",
+    "r": "differential_of",
+    "o": "Diffuse alveolar hemorrhage",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   },
+   {
+    "s": "central perihilar ground glass opacities",
+    "r": "supports",
+    "o": "post-obstructive (negative pressure) pulmonary edema",
+    "src": [
+     "chest_case_atlas"
+    ]
+   },
+   {
+    "s": "ground-glass opacity",
+    "r": "suggests",
+    "o": "Acute Chest Syndrome",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Atypical infection",
+    "r": "associated_with",
+    "o": "ground-glass opacity",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "peripheral consolidation or ground glass",
+    "r": "differential_of",
+    "o": "organizing pneumonia",
+    "src": [
+     "core_radiology"
+    ]
+   },
+   {
+    "s": "ground-glass opacity",
+    "r": "suggests",
+    "o": "pulmonary hemorrhage",
+    "src": [
+     "expertddx"
+    ]
+   }
+  ],
+  "Pulmonary fibrotic sequela": [
+   {
+    "s": "honeycomb lung",
+    "r": "suggests",
+    "o": "usual interstitial pneumonia",
+    "src": [
+     "expertddx",
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "honeycomb lung",
+    "r": "associated_with",
+    "o": "Advanced fibrosis",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "honeycomb lung",
+    "r": "differential_of",
+    "o": "usual interstitial pneumonia",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "basilar predominant fibrosing interstitial lung disease on axial HRCT",
+    "r": "supports",
+    "o": "usual interstitial pneumonia",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Traction bronchiectasis without honeycombing",
+    "r": "excludes",
+    "o": "usual interstitial pneumonia",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "usual interstitial pneumonia",
+    "r": "suggests",
+    "o": "honeycomb lung",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "honeycomb lung",
+    "r": "associated_with",
+    "o": "traction bronchiectasis",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "clustered basilar bronchiectasis",
+    "r": "differential_of",
+    "o": "honeycomb cysts",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "sarcoidosis",
+    "r": "suggests",
+    "o": "peribronchovascular honeycombing",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "familial pulmonary fibrosis",
+    "r": "associated_with",
+    "o": "IPF diagnosis",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "architectural distortion",
+    "r": "differential_of",
+    "o": "idiopathic pulmonary fibrosis",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "basilar honeycombing",
+    "r": "suggests",
+    "o": "usual interstitial pneumonia",
+    "src": [
+     "expertddx"
+    ]
+   }
+  ],
+  "Pleural effusion": [
+   {
+    "s": "pleural effusion",
+    "r": "suggests",
+    "o": "Meniscus sign",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "pleural effusion",
+    "r": "associated_with",
+    "o": "pneumonia",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Mediastinal Shift",
+    "r": "differential_of",
+    "o": "pleural effusion",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "absence of air bronchogram",
+    "r": "supports",
+    "o": "right pleural effusion",
+    "src": [
+     "cxr_made_easy"
+    ]
+   },
+   {
+    "s": "SARS-CoV-2 infection",
+    "r": "excludes",
+    "o": "pleural effusion",
+    "src": [
+     "core_radiology"
+    ]
+   },
+   {
+    "s": "Pleural Infection",
+    "r": "suggests",
+    "o": "pleural effusion",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "adhesion",
+    "r": "associated_with",
+    "o": "loculated pleural fluid",
+    "src": [
+     "grainger"
+    ]
+   },
+   {
+    "s": "displacement of trachea and carina to the left",
+    "r": "supports",
+    "o": "right pleural effusion",
+    "src": [
+     "cxr_made_easy"
+    ]
+   },
+   {
+    "s": "Bilateral pleural effusions",
+    "r": "suggests",
+    "o": "Congenital Pulmonary Lymphangiectasia",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "pleural effusion",
+    "r": "associated_with",
+    "o": "pleural deposits",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   },
+   {
+    "s": "rheumatoid nodule",
+    "r": "associated_with",
+    "o": "pleural effusion",
+    "src": [
+     "expertddx"
+    ]
+   }
+  ],
+  "Mosaic attenuation pattern": [
+   {
+    "s": "mosaic pattern of attenuation",
+    "r": "suggests",
+    "o": "pulmonary hypertension secondary to vascular disease",
+    "src": [
+     "chest_diseases"
+    ]
+   },
+   {
+    "s": "sarcoidosis",
+    "r": "associated_with",
+    "o": "Mosaic attenuation",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "bronchiectasis",
+    "r": "associated_with",
+    "o": "Mosaic attenuation",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Constrictive Bronchiolitis",
+    "r": "associated_with",
+    "o": "mosaic attenuation",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "chronic obstructive pulmonary disease",
+    "r": "associated_with",
+    "o": "Mosaic perfusion",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   }
+  ],
+  "Peribronchial thickening": [
+   {
+    "s": "cystic fibrosis",
+    "r": "suggests",
+    "o": "bronchial wall thickening",
+    "src": [
+     "grainger"
+    ]
+   },
+   {
+    "s": "sarcoidosis",
+    "r": "associated_with",
+    "o": "bronchial wall thickening",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   },
+   {
+    "s": "sarcoidosis",
+    "r": "suggests",
+    "o": "peribronchovascular honeycombing",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "pulmonary edema",
+    "r": "associated_with",
+    "o": "Peribronchovascular edema",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "pulmonary nodule with max_diameter > 1 cm and peribronchovascular distribution",
+    "r": "suggests",
+    "o": "Kaposi sarcoma",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "Constrictive Bronchiolitis",
+    "r": "associated_with",
+    "o": "bronchial wall thickening",
+    "src": [
+     "expertddx"
+    ]
+   }
+  ],
+  "Consolidation": [
+   {
+    "s": "consolidation",
+    "r": "suggests",
+    "o": "organizing pneumonia",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "Fungal infection",
+    "r": "associated_with",
+    "o": "consolidation",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "peripheral consolidation",
+    "r": "differential_of",
+    "o": "pneumonia",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "consolidation",
+    "r": "supports",
+    "o": "pneumonia",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "consolidation",
+    "r": "suggests",
+    "o": "Alveolar Microlithiasis",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Silhouetting sign",
+    "r": "associated_with",
+    "o": "consolidation",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Bacterial Pneumonia",
+    "r": "differential_of",
+    "o": "Consolidation (lobar or segmental)",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "airspace consolidation in right lung base on PA chest radiograph",
+    "r": "supports",
+    "o": "pneumonia",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Upper lobe consolidation",
+    "r": "suggests",
+    "o": "tuberculosis",
+    "src": [
+     "cxr_made_easy"
+    ]
+   },
+   {
+    "s": "Patchy consolidations",
+    "r": "associated_with",
+    "o": "hemorrhage",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "peripheral consolidation or ground glass",
+    "r": "differential_of",
+    "o": "organizing pneumonia",
+    "src": [
+     "core_radiology"
+    ]
+   },
+   {
+    "s": "consolidation",
+    "r": "suggests",
+    "o": "inflammatory cells in airspaces",
+    "src": [
+     "grainger"
+    ]
+   }
+  ],
+  "Bronchiectasis": [
+   {
+    "s": "bronchiectasis",
+    "r": "suggests",
+    "o": "air trapping",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "mucus plugging",
+    "r": "associated_with",
+    "o": "bronchiectasis",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   },
+   {
+    "s": "cystic fibrosis",
+    "r": "differential_of",
+    "o": "Other Causes of Bronchiectasis",
+    "src": [
+     "chest_case_atlas"
+    ]
+   },
+   {
+    "s": "Traction bronchiectasis without honeycombing",
+    "r": "excludes",
+    "o": "usual interstitial pneumonia",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "cystic fibrosis",
+    "r": "suggests",
+    "o": "bronchiectasis",
+    "src": [
+     "grainger"
+    ]
+   },
+   {
+    "s": "bronchiectasis",
+    "r": "associated_with",
+    "o": "Signet ring sign",
+    "src": [
+     "core_radiology"
+    ]
+   },
+   {
+    "s": "clustered basilar bronchiectasis",
+    "r": "differential_of",
+    "o": "honeycomb cysts",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "right basilar branching tubular opacities",
+    "r": "suggests",
+    "o": "bronchiectasis with intrinsic mucus plugs",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "bronchiectasis",
+    "r": "associated_with",
+    "o": "chronic aspiration",
+    "src": [
+     "core_radiology"
+    ]
+   },
+   {
+    "s": "sarcoidosis",
+    "r": "differential_of",
+    "o": "Upper lobe peripheral bronchiectasis",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "bronchiectasis",
+    "r": "associated_with",
+    "o": "Mosaic attenuation",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "Branching cystic structures",
+    "r": "differential_of",
+    "o": "traction bronchiectasis",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   }
+  ],
+  "Interlobular septal thickening": [
+   {
+    "s": "pulmonary interlobular septum",
+    "r": "suggests",
+    "o": "pulmonary edema",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "sarcoidosis",
+    "r": "associated_with",
+    "o": "interlobular septal thickening",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "ground-glass opacity with interlobular septal thickening",
+    "r": "suggests",
+    "o": "pneumonia",
+    "src": [
+     "expertddx"
+    ]
+   },
+   {
+    "s": "intralobular interstitial thickening",
+    "r": "associated_with",
+    "o": "usual interstitial pneumonia",
+    "src": [
+     "dx_radiology_chest"
+    ]
+   },
+   {
+    "s": "Bilateral interlobular septal thickening",
+    "r": "suggests",
+    "o": "Drug-induced pulmonary edema",
+    "src": [
+     "hrct_fundamentals"
+    ]
+   },
+   {
+    "s": "ground-glass opacity with interlobular septal thickening",
+    "r": "suggests",
+    "o": "pulmonary alveolar proteinosis",
+    "src": [
+     "expertddx"
+    ]
+   }
+  ]
+ }
+}

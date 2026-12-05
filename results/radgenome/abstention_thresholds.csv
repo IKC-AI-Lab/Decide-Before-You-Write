@@ -1,0 +1,19 @@
+finding,pi_hi,pi_lo,own_threshold,dev_positives
+Medical material,0.6,0.05,1,121
+Arterial wall calcification,0.5,0.05,1,338
+Cardiomegaly,0.45,0.05,1,119
+Pericardial effusion,0.35,0.05,1,82
+Coronary artery wall calcification,0.4,0.05,1,293
+Hiatal hernia,0.3,0.05,1,148
+Lymphadenopathy,0.35,0.05,1,299
+Emphysema,0.3,0.05,1,226
+Atelectasis,0.3,0.05,1,298
+Lung nodule,0.5,0.05,1,519
+Lung opacity,0.35,0.05,1,418
+Pulmonary fibrotic sequela,0.3,0.05,1,309
+Pleural effusion,0.3,0.05,1,146
+Mosaic attenuation pattern,0.3,0.05,1,103
+Peribronchial thickening,0.3,0.05,1,120
+Consolidation,0.3,0.05,1,204
+Bronchiectasis,0.3,0.05,1,124
+Interlobular septal thickening,0.3,0.05,1,95

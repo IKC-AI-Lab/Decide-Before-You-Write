@@ -1,0 +1,4 @@
+origin,sentences,per_report_mean,per_report_sd,share_no_finding,share_laterality,share_device_surgery,share_verbatim_training
+draft,17550,11.2212,1.952,0.7883,0.267,0.0,0.9763
+completion,3492,2.2327,2.2831,0.0,0.3525,0.0,0.8814
+edit,6573,4.2027,4.4024,0.7869,0.2113,0.0002,1.0

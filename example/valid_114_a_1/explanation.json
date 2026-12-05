@@ -1,0 +1,1115 @@
+{
+ "volume": "valid_114_a_1",
+ "evidence_source": "valid_114_a_1",
+ "margin": 0.1,
+ "note": "GEM is an optional explanation layer applied after scoring. Its labels describe agreement between report sentences and the model's own evidence, not clinical correctness.",
+ "label_counts": {
+  "supported": 14,
+  "weakly_supported": 0,
+  "contradicted": 0,
+  "unsupported": 0,
+  "contextual": 22
+ },
+ "sentences": [
+  {
+   "index": 1,
+   "text": "Interlobular septal thickening is present.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Interlobular septal thickening",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.688764214515686,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "pulmonary interlobular septum suggests pulmonary edema",
+       "relation": "suggests",
+       "sources": [
+        "hrct_fundamentals"
+       ]
+      },
+      {
+       "text": "sarcoidosis is associated with interlobular septal thickening",
+       "relation": "associated_with",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "ground-glass opacity with interlobular septal thickening suggests pneumonia",
+       "relation": "suggests",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Bone structures in the study area are natural.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 3,
+   "text": "Vertebral corpus heights are preserved.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 4,
+   "text": "No pathological increase in wall thickness was observed in the thoracic esophagus.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 5,
+   "text": "There is no pathological wall thickness increase in the esophagus within the sections.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 6,
+   "text": "There is minimal pericardial effusion.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Pericardial effusion",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.6025741696357727,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "Oreo cookie sign suggests pericardial effusion",
+       "relation": "suggests",
+       "sources": [
+        "chest_case_atlas"
+       ]
+      },
+      {
+       "text": "uremia is associated with pericardial effusion",
+       "relation": "associated_with",
+       "sources": [
+        "chest_case_atlas"
+       ]
+      },
+      {
+       "text": "Absent Pericardium is in the differential of pericardial effusion",
+       "relation": "differential_of",
+       "sources": [
+        "di_cardiovascular"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Heart contour and size are normal.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 8,
+   "text": "In the upper abdominal sections within the image, no pathology was detected as far as can be observed within the borders of non-contrast CT.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "limitation",
+   "claims": []
+  },
+  {
+   "index": 9,
+   "text": "Bilateral adrenal glands were normal and no space-occupying lesion was detected.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 10,
+   "text": "Pericardial thickening was not detected.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "other",
+   "claims": []
+  },
+  {
+   "index": 11,
+   "text": "Minimal pericardial effusion was observed.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Pericardial effusion",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.6025741696357727,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "Oreo cookie sign suggests pericardial effusion",
+       "relation": "suggests",
+       "sources": [
+        "chest_case_atlas"
+       ]
+      },
+      {
+       "text": "uremia is associated with pericardial effusion",
+       "relation": "associated_with",
+       "sources": [
+        "chest_case_atlas"
+       ]
+      },
+      {
+       "text": "Absent Pericardium is in the differential of pericardial effusion",
+       "relation": "differential_of",
+       "sources": [
+        "di_cardiovascular"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 13,
+   "text": "There are areas of increased density consistent with linear atelectasis in the lower lobes of both lungs.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Medical material",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.8931735157966614,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": []
+    },
+    {
+     "finding": "Atelectasis",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.8667572140693665,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "left pleural effusion is associated with left lower lobe collapse",
+       "relation": "associated_with",
+       "sources": [
+        "cxr_made_easy"
+       ]
+      },
+      {
+       "text": "pneumothorax is in the differential of Relaxation atelectasis",
+       "relation": "differential_of",
+       "sources": [
+        "chest_case_atlas"
+       ]
+      },
+      {
+       "text": "middle and right lower lobe atelectasis is associated with intrinsic bronchiectasis",
+       "relation": "associated_with",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "The widths of the mediastinal main vascular structures are normal.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 15,
+   "text": "The mediastinum could not be evaluated optimally in the non-contrast examination.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "limitation",
+   "claims": []
+  },
+  {
+   "index": 16,
+   "text": "In the current examination, there is an area of increase in density consistent with newly developed pneumonic infiltration in the lower lobe of the right lung.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Medical material",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.8931735157966614,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": []
+    },
+    {
+     "finding": "Lung opacity",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.8586594462394714,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "ground-glass opacity suggests pneumonia",
+       "relation": "suggests",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "Siderosis is associated with ground-glass opacity",
+       "relation": "associated_with",
+       "sources": [
+        "hrct_fundamentals"
+       ]
+      },
+      {
+       "text": "viral pneumonia is in the differential of ground-glass opacity",
+       "relation": "differential_of",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "When examined in the lung parenchyma window; In the current examination, there is an effusion measuring 30 mm in the deepest part on the left and 25 mm in the deepest part on the right in both pleural spaces.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "other",
+   "claims": []
+  },
+  {
+   "index": 18,
+   "text": "In the upper lobe segments of the left lung, interlobular septal thickness increases and irregularly bordered consolidation areas are observed.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Consolidation",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.8561597466468811,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": {
+      "anatomy": "lung",
+      "state": "present",
+      "calibrated_probability": 0.9993839263916016,
+      "threshold": 0.5979999899864197,
+      "agrees": true
+     },
+     "knowledge": [
+      {
+       "text": "consolidation suggests organizing pneumonia",
+       "relation": "suggests",
+       "sources": [
+        "hrct_fundamentals"
+       ]
+      },
+      {
+       "text": "Fungal infection is associated with consolidation",
+       "relation": "associated_with",
+       "sources": [
+        "hrct_fundamentals"
+       ]
+      },
+      {
+       "text": "peripheral consolidation is in the differential of pneumonia",
+       "relation": "differential_of",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    },
+    {
+     "finding": "Interlobular septal thickening",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.688764214515686,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "pulmonary interlobular septum suggests pulmonary edema",
+       "relation": "suggests",
+       "sources": [
+        "hrct_fundamentals"
+       ]
+      },
+      {
+       "text": "sarcoidosis is associated with interlobular septal thickening",
+       "relation": "associated_with",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "ground-glass opacity with interlobular septal thickening suggests pneumonia",
+       "relation": "suggests",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "In the current examination, there is an area of increase in density consistent with newly developed consolidation in the lower lobe of the left lung, in which air bronchograms are also observed.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Medical material",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.8931735157966614,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": []
+    },
+    {
+     "finding": "Consolidation",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.8561597466468811,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": {
+      "anatomy": "lung",
+      "state": "present",
+      "calibrated_probability": 0.9993839263916016,
+      "threshold": 0.5979999899864197,
+      "agrees": true
+     },
+     "knowledge": [
+      {
+       "text": "consolidation suggests organizing pneumonia",
+       "relation": "suggests",
+       "sources": [
+        "hrct_fundamentals"
+       ]
+      },
+      {
+       "text": "Fungal infection is associated with consolidation",
+       "relation": "associated_with",
+       "sources": [
+        "hrct_fundamentals"
+       ]
+      },
+      {
+       "text": "peripheral consolidation is in the differential of pneumonia",
+       "relation": "differential_of",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Mediastinal main vascular structures, heart contour, size are normal.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 21,
+   "text": "There are short lymph nodes less than 1 cm in diameter in the mediastinum and hilar regions.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Lymphadenopathy",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.7011390328407288,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": {
+      "anatomy": "mediastinal tissue",
+      "state": "absent",
+      "calibrated_probability": 0.19562803208827972,
+      "threshold": 0.22300000488758087,
+      "agrees": false
+     },
+     "knowledge": [
+      {
+       "text": "mediastinal lymphadenopathy suggests sarcoidosis",
+       "relation": "suggests",
+       "sources": [
+        "cxr_made_easy"
+       ]
+      },
+      {
+       "text": "pulmonary edema is associated with lymphadenopathy",
+       "relation": "associated_with",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "lymphadenopathy is in the differential of Recurrent Lymphoma",
+       "relation": "differential_of",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "No lytic-destructive lesions were observed in the bone structures within the sections.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 23,
+   "text": "As far as can be seen; mediastinal main vascular structures, heart contour, size are normal.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 24,
+   "text": "No lytic-destructive lesion in favor of metastasis was observed in bone structures.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 25,
+   "text": "In addition, there are many LAPs that have lost their normal configuration in the mediastinum.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 26,
+   "text": "Mediastinal structures cannot be evaluated optimally because contrast material is not given.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "limitation",
+   "claims": []
+  },
+  {
+   "index": 27,
+   "text": "Thoracic aorta diameter is normal.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 28,
+   "text": "There is bilateral minimal pleural effusion.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Pleural effusion",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.9367276430130005,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "pleural effusion suggests Meniscus sign",
+       "relation": "suggests",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "pleural effusion is associated with pneumonia",
+       "relation": "associated_with",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "Mediastinal Shift is in the differential of pleural effusion",
+       "relation": "differential_of",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "text": "Upper abdominal organs included in the sections are normal.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 30,
+   "text": "Pleural effusion is observed on the right.",
+   "in_impression": false,
+   "label": null,
+   "kind": null,
+   "claims": [
+    {
+     "finding": "Pleural effusion",
+     "polarity": "present",
+     "evidence_state": "present",
+     "calibrated_probability": 0.9367276430130005,
+     "threshold": 0.5,
+     "near_threshold": false,
+     "label": "supported",
+     "region": null,
+     "knowledge": [
+      {
+       "text": "pleural effusion suggests Meniscus sign",
+       "relation": "suggests",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "pleural effusion is associated with pneumonia",
+       "relation": "associated_with",
+       "sources": [
+        "expertddx"
+       ]
+      },
+      {
+       "text": "Mediastinal Shift is in the differential of pleural effusion",
+       "relation": "differential_of",
+       "sources": [
+        "expertddx"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "text": "No occlusive pathology was detected in the trachea and both main bronchi.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "normal_statement",
+   "claims": []
+  },
+  {
+   "index": 32,
+   "text": "Trachea, both main bronchi are open.",
+   "in_impression": false,
+   "label": "contextual",
+   "kind": "other",
+   "claims": []
+  }
+ ],
+ "evidence_present_not_mentioned": [],
+ "sources": {
+  "chest_case_atlas": "Chest Imaging Case Atlas, 2nd ed.",
+  "cxr_made_easy": "Chest X-Ray Made Easy, 4th ed.",
+  "di_cardiovascular": "Diagnostic Imaging: Cardiovascular, 2nd ed.",
+  "expertddx": "ExpertDDx: Chest (Carter), 2nd ed. (2020)",
+  "hrct_fundamentals": "Fundamentals of High-Resolution Lung CT: Common Findings, Common Patterns, Common Diseases and Differential Diagnosis, 2nd ed."
+ },
+ "rag": {
+  "model": "local-llm",
+  "prompt_hash": "7bcd0f79aa0717d1",
+  "context": {
+   "E1": {
+    "finding": "Interlobular septal thickening",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.688764214515686,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K1": {
+    "text": "pulmonary interlobular septum suggests pulmonary edema",
+    "sources": [
+     "hrct_fundamentals"
+    ]
+   },
+   "K2": {
+    "text": "sarcoidosis is associated with interlobular septal thickening",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "K3": {
+    "text": "ground-glass opacity with interlobular septal thickening suggests pneumonia",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "E2": {
+    "finding": "Pericardial effusion",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.6025741696357727,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K4": {
+    "text": "Oreo cookie sign suggests pericardial effusion",
+    "sources": [
+     "chest_case_atlas"
+    ]
+   },
+   "K5": {
+    "text": "uremia is associated with pericardial effusion",
+    "sources": [
+     "chest_case_atlas"
+    ]
+   },
+   "K6": {
+    "text": "Absent Pericardium is in the differential of pericardial effusion",
+    "sources": [
+     "di_cardiovascular"
+    ]
+   },
+   "E3": {
+    "finding": "Pericardial effusion",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.6025741696357727,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "E4": {
+    "finding": "Medical material",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.8931735157966614,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "E5": {
+    "finding": "Atelectasis",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.8667572140693665,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K7": {
+    "text": "left pleural effusion is associated with left lower lobe collapse",
+    "sources": [
+     "cxr_made_easy"
+    ]
+   },
+   "K8": {
+    "text": "pneumothorax is in the differential of Relaxation atelectasis",
+    "sources": [
+     "chest_case_atlas"
+    ]
+   },
+   "K9": {
+    "text": "middle and right lower lobe atelectasis is associated with intrinsic bronchiectasis",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "E6": {
+    "finding": "Medical material",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.8931735157966614,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "E7": {
+    "finding": "Lung opacity",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.8586594462394714,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K10": {
+    "text": "ground-glass opacity suggests pneumonia",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "K11": {
+    "text": "Siderosis is associated with ground-glass opacity",
+    "sources": [
+     "hrct_fundamentals"
+    ]
+   },
+   "K12": {
+    "text": "viral pneumonia is in the differential of ground-glass opacity",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "E8": {
+    "finding": "Consolidation",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.8561597466468811,
+    "threshold": 0.5,
+    "report_says": "present",
+    "region": {
+     "anatomy": "lung",
+     "state": "present",
+     "calibrated_probability": 0.9993839263916016,
+     "threshold": 0.5979999899864197,
+     "agrees": true
+    }
+   },
+   "K13": {
+    "text": "consolidation suggests organizing pneumonia",
+    "sources": [
+     "hrct_fundamentals"
+    ]
+   },
+   "K14": {
+    "text": "Fungal infection is associated with consolidation",
+    "sources": [
+     "hrct_fundamentals"
+    ]
+   },
+   "K15": {
+    "text": "peripheral consolidation is in the differential of pneumonia",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "E9": {
+    "finding": "Interlobular septal thickening",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.688764214515686,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "E10": {
+    "finding": "Medical material",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.8931735157966614,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "E11": {
+    "finding": "Consolidation",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.8561597466468811,
+    "threshold": 0.5,
+    "report_says": "present",
+    "region": {
+     "anatomy": "lung",
+     "state": "present",
+     "calibrated_probability": 0.9993839263916016,
+     "threshold": 0.5979999899864197,
+     "agrees": true
+    }
+   },
+   "E12": {
+    "finding": "Lymphadenopathy",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.7011390328407288,
+    "threshold": 0.5,
+    "report_says": "present",
+    "region": {
+     "anatomy": "mediastinal tissue",
+     "state": "absent",
+     "calibrated_probability": 0.19562803208827972,
+     "threshold": 0.22300000488758087,
+     "agrees": false
+    }
+   },
+   "K16": {
+    "text": "mediastinal lymphadenopathy suggests sarcoidosis",
+    "sources": [
+     "cxr_made_easy"
+    ]
+   },
+   "K17": {
+    "text": "pulmonary edema is associated with lymphadenopathy",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "K18": {
+    "text": "lymphadenopathy is in the differential of Recurrent Lymphoma",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "E13": {
+    "finding": "Pleural effusion",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.9367276430130005,
+    "threshold": 0.5,
+    "report_says": "present"
+   },
+   "K19": {
+    "text": "pleural effusion suggests Meniscus sign",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "K20": {
+    "text": "pleural effusion is associated with pneumonia",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "K21": {
+    "text": "Mediastinal Shift is in the differential of pleural effusion",
+    "sources": [
+     "expertddx"
+    ]
+   },
+   "E14": {
+    "finding": "Pleural effusion",
+    "label": "supported",
+    "evidence_state": "present",
+    "calibrated_probability": 0.9367276430130005,
+    "threshold": 0.5,
+    "report_says": "present"
+   }
+  },
+  "explanations": [
+   {
+    "sentence_index": 1,
+    "source": "llm",
+    "text": "Interlobular septal thickening is supported by the model with a calibrated probability of 0.689, exceeding the 0.5 threshold [E1]. Pulmonary interlobular septal thickening is a recognized imaging feature that may suggest pulmonary edema [K1].",
+    "citations": [
+     "E1",
+     "K1"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Interlobular septal thickening is supported by the model with a calibrated probability of 0.689, exceeding the 0.5 threshold [E1]. Pulmonary interlobular septal thickening is a recognized imaging feature that may suggest pulmonary edema [K1].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 6,
+    "source": "llm",
+    "text": "Pericardial effusion is supported by the model with a calibrated probability of 0.603, above the 0.5 threshold [E2]. The Oreo cookie sign is a recognized imaging feature associated with pericardial effusion [K4].",
+    "citations": [
+     "E2",
+     "K4"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Pericardial effusion is supported by the model with a calibrated probability of 0.603, above the 0.5 threshold [E2]. The Oreo cookie sign is a recognized imaging feature associated with pericardial effusion [K4].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 11,
+    "source": "llm",
+    "text": "Pericardial effusion is supported by the model with a calibrated probability of 0.603, above the 0.5 threshold [E3]. Uremia is a known association with pericardial effusion [K5].",
+    "citations": [
+     "E3",
+     "K5"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Pericardial effusion is supported by the model with a calibrated probability of 0.603, above the 0.5 threshold [E3]. Uremia is a known association with pericardial effusion [K5].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 13,
+    "source": "llm",
+    "text": "Atelectasis is supported by the model with a calibrated probability of 0.867, well above the 0.5 threshold [E5]. Left pleural effusion is associated with left lower lobe collapse, providing relevant context for lower lobe atelectasis [K7].",
+    "citations": [
+     "E5",
+     "K7"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Atelectasis is supported by the model with a calibrated probability of 0.867, well above the 0.5 threshold [E5]. Left pleural effusion is associated with left lower lobe collapse, providing relevant context for lower lobe atelectasis [K7].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": false
+   },
+   {
+    "sentence_index": 16,
+    "source": "llm",
+    "text": "Lung opacity is supported by the model with a calibrated probability of 0.859, above the 0.5 threshold [E7]. Ground-glass opacity is a recognized imaging pattern that suggests pneumonia [K10].",
+    "citations": [
+     "E7",
+     "K10"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Lung opacity is supported by the model with a calibrated probability of 0.859, above the 0.5 threshold [E7]. Ground-glass opacity is a recognized imaging pattern that suggests pneumonia [K10].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": false
+   },
+   {
+    "sentence_index": 18,
+    "source": "llm",
+    "text": "Consolidation is supported by the model with a calibrated probability of 0.856, above the 0.5 threshold, and the regional assessment agrees [E8]. Interlobular septal thickening is also supported with a probability of 0.689 [E9]. Consolidation is a recognized imaging feature that may suggest organizing pneumonia [K13].",
+    "citations": [
+     "E8",
+     "E9",
+     "K13"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Consolidation is supported by the model with a calibrated probability of 0.856, above the 0.5 threshold, and the regional assessment agrees [E8]. Interlobular septal thickening is also supported with a probability of 0.689 [E9]. Consolidation is a recognized imaging feature that may suggest organizing pneumonia [K13].",
+    "statements": 3,
+    "statements_cited": 3,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 19,
+    "source": "llm",
+    "text": "Consolidation is supported by the model with a calibrated probability of 0.856, above the 0.5 threshold, and the regional assessment agrees [E11]. Peripheral consolidation is in the differential of pneumonia [K15].",
+    "citations": [
+     "E11",
+     "K15"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Consolidation is supported by the model with a calibrated probability of 0.856, above the 0.5 threshold, and the regional assessment agrees [E11]. Peripheral consolidation is in the differential of pneumonia [K15].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": false
+   },
+   {
+    "sentence_index": 21,
+    "source": "llm",
+    "text": "Lymphadenopathy is supported by the model with a calibrated probability of 0.701, above the 0.5 threshold [E12]. However, the regional assessment for mediastinal tissue is not in agreement, as the region state is absent with a probability of 0.196 below its threshold of 0.223 [E12]. Mediastinal lymphadenopathy is a recognized feature that may suggest sarcoidosis [K16].",
+    "citations": [
+     "E12",
+     "K16"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Lymphadenopathy is supported by the model with a calibrated probability of 0.701, above the 0.5 threshold [E12]. However, the regional assessment for mediastinal tissue is not in agreement, as the region state is absent with a probability of 0.196 below its threshold of 0.223 [E12]. Mediastinal lymphadenopathy is a recognized feature that may suggest sarcoidosis [K16].",
+    "statements": 3,
+    "statements_cited": 3,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 28,
+    "source": "llm",
+    "text": "Pleural effusion is supported by the model with a calibrated probability of 0.937, well above the 0.5 threshold [E13]. Pleural effusion is associated with pneumonia, providing relevant clinical context [K20].",
+    "citations": [
+     "E13",
+     "K20"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Pleural effusion is supported by the model with a calibrated probability of 0.937, well above the 0.5 threshold [E13]. Pleural effusion is associated with pneumonia, providing relevant clinical context [K20].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   },
+   {
+    "sentence_index": 30,
+    "source": "llm",
+    "text": "Pleural effusion is supported by the model with a calibrated probability of 0.937, well above the 0.5 threshold [E14]. The Meniscus sign is a recognized imaging feature of pleural effusion [K19].",
+    "citations": [
+     "E14",
+     "K19"
+    ],
+    "gate_reasons": [],
+    "llm_text": "Pleural effusion is supported by the model with a calibrated probability of 0.937, well above the 0.5 threshold [E14]. The Meniscus sign is a recognized imaging feature of pleural effusion [K19].",
+    "statements": 2,
+    "statements_cited": 2,
+    "cites_own_evidence": true
+   }
+  ],
+  "parse_ok": true,
+  "summary_reasons": [],
+  "summary_source": "llm",
+  "summary": "The report describes multiple supported findings including interlobular septal thickening, pericardial effusion, atelectasis, consolidation, and pleural effusion, all with calibrated probabilities above the decision threshold [E1, E2, E5, E8, E13]. These findings collectively suggest a multifocal pulmonary and pleural process [K1, K13, K20]."
+ }
+}

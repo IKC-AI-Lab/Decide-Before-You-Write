@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://medxcribe.local/schemas/evidence-record/1.0.0",
+  "title": "EvidenceRecord",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "volume_id",
+    "finding",
+    "state",
+    "probability",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "volume_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "patient_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "finding": {
+      "type": "string",
+      "minLength": 1
+    },
+    "anatomy": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "state": {
+      "enum": [
+        "present",
+        "absent",
+        "unknown"
+      ]
+    },
+    "probability": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "calibrated_probability": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "uncertainty": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0.0
+    },
+    "spatial_reference": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Pointer to the region this record is about, as '<mask-cache-dir>/<volume>.npz#channel=<i>'. The index is the ANATOMY INVENTORY ROW, so the pointer resolves literally against the named file's 210-channel array. It is NOT the 195-element primary channel index the models work in; those two spaces differ (lung is primary 96 and inventory 103), and records published before 2026-09-16 carry the primary index here, which resolves to the wrong organ. Null for volume-level records, which have no location."
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "producer",
+        "run_id",
+        "checkpoint_sha256",
+        "source_modality"
+      ],
+      "properties": {
+        "producer": {
+          "type": "string"
+        },
+        "run_id": {
+          "type": "string"
+        },
+        "checkpoint_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "source_modality": {
+          "enum": [
+            "ct_image",
+            "segmentation",
+            "derived_measurement"
+          ]
+        }
+      }
+    }
+  }
+}

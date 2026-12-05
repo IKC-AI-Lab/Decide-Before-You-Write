@@ -1,0 +1,82 @@
+# ---------------------------------------------------------------------------
+# Pipeline outputs and downloads (recreated by the scripts; see README)
+# ---------------------------------------------------------------------------
+# CTERG_WORK_ROOT default: caches, features, checkpoints, decodes (~170 GB)
+/work/
+# CTERG_RESOURCES default: scripts/00_fetch_resources.sh downloads
+/resources/
+
+# Large binary formats, wherever they appear (models, volumes, mask caches)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.parquet
+
+# ---------------------------------------------------------------------------
+# Environments
+# ---------------------------------------------------------------------------
+# scripts/setup_env.sh
+/.conda_env/
+.venv/
+venv/
+.python-version
+
+# Local experiment config with this machine's paths (configs/experiment.yaml is the template)
+configs/experiment.local.yaml
+/work_ctrg/
+
+# Secrets (the RAG layer reads CTERG_LLM_* from the environment; never commit keys)
+.env
+.env.*
+*.key
+*.pem
+secrets*
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Logs and scratch at the repository root (results/<dataset>/*/logs/ are versioned)
+# ---------------------------------------------------------------------------
+/*.log
+nohup.out
+/tmp/
+/scratch/
+
+# ---------------------------------------------------------------------------
+# Editors and operating systems
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# collab-board review sessions (local)
+.collab-board/
+
+# local run outputs and launch scripts (machine-specific; never committed)
+/clean_verify/

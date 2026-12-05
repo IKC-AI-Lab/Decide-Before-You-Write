@@ -1,0 +1,15 @@
+candidate,reference,metric,volumes,candidate_value,reference_value,delta,ci_low,ci_high,p
+final,diffvp,green,1564,0.3406,0.3916,0.0509,0.0396,0.0623,0.0
+final,diffvp,significant_errors,1564,7.0691,6.5654,-0.5036,-0.6969,-0.3048,0.0
+final,m3d,green,1564,0.0152,0.3916,0.3764,0.3635,0.3894,0.0
+final,m3d,significant_errors,1564,10.9693,6.5654,-4.4039,-4.6408,-4.1605,0.0
+final,reg2rg,green,1564,0.3698,0.3916,0.0217,0.0099,0.0336,0.0002
+final,reg2rg,significant_errors,1564,6.7462,6.5654,-0.1807,-0.3873,0.0262,0.0864
+final,retrieval_ecc,green,1564,0.3739,0.3916,0.0177,0.0085,0.0269,0.0004
+final,retrieval_ecc,significant_errors,1564,6.571,6.5654,-0.0055,-0.1771,0.1681,0.9564
+final,template_edit,green,1564,0.3847,0.3916,0.0069,-0.0023,0.0157,0.1396
+final,template_edit,significant_errors,1564,6.6445,6.5654,-0.0791,-0.244,0.097,0.3716
+gated,final,green,1564,0.3916,0.4097,0.0181,0.0128,0.0234,0.0
+gated,final,significant_errors,1564,6.5654,6.2681,-0.2973,-0.4113,-0.1793,0.0
+reg2rg_ecc,reg2rg,green,1564,0.3698,0.3529,-0.0169,-0.0283,-0.0053,0.0042
+reg2rg_ecc,reg2rg,significant_errors,1564,6.7462,6.9015,0.1554,-0.0567,0.368,0.1506

@@ -1,0 +1,39 @@
+{
+ "volume": "valid_1161_a_1",
+ "seconds": {
+  "preprocess": 0.67,
+  "encoder": 0.122,
+  "masks": 0.043,
+  "evidence": 0.093,
+  "refine": 0.016,
+  "writer_load": 0.0,
+  "decode": 9.997,
+  "consensus": 73.551,
+  "explain": 0.002,
+  "rag": 238.369,
+  "total": 322.863
+ },
+ "elapsed": {
+  "preprocess": 0.67,
+  "encoder": 0.792,
+  "masks": 0.835,
+  "evidence": 0.927,
+  "refine": 0.944,
+  "writer_load": 0.944,
+  "decode": 10.941,
+  "consensus": 84.492,
+  "explain": 84.494,
+  "rag": 322.863
+ },
+ "ready_seconds": {
+  "report": 84.492,
+  "gem_report": 322.863
+ },
+ "warm_system": true,
+ "model_load_seconds": 2.607,
+ "llm_calls": 2,
+ "llm_cache_hits": 0,
+ "llm_model": "local-llm",
+ "llm_reasoning_effort": "low",
+ "llm_max_tokens": 4096
+}

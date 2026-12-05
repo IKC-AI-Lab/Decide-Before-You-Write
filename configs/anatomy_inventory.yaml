@@ -1,0 +1,7 @@
+# Routing tier thresholds, applied to train-split mask statistics only.
+thresholds:
+  readable_rate_min: 0.999
+  binary_rate_min: 0.999
+  finite_affine_rate_min: 0.999
+  core_nonempty_rate_min: 0.50
+  expanded_nonempty_rate_min: 0.05
