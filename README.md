@@ -1,13 +1,15 @@
 # CT Evidence-Reasoning Report Generation
 
-Chest CT report generation from the CT volume alone, in four modules:
+Code and results for *Decide Before You Write: A Decision-Constrained Framework for Chest CT Report Generation*.
+
+Chest CT report generation from the CT volume alone, in four modules (with optional abstention applied after draft generation and before ECC filtering):
 
 | module | does | code |
 |---|---|---|
-| EDM, evidence decision module | 3D encoder + anatomy head (masks from the CT), region readout, calibrated present / absent / unknown decisions for 18 findings, image-refined evidence | [src/edm](src/edm) |
-| ECW, evidence-conditioned writer | BioGPT conditioned on the evidence and the nearest training report; writes the draft | [src/ecw](src/ecw) |
-| ECC, evidence consistency check | removes draft sentences that contradict the decisions, states missing findings, consensus edit of the writer's draft towards the nearest training reports (found from the image, the evidence and the draft) under evidence locks | [src/ecc](src/ecc) |
-| GEM, grounded explanation module | per-sentence support labels, retrieved knowledge and an LLM-written cited explanation; applied after scoring | [src/gem](src/gem) |
+| EDM, evidence decision module | 3D encoder + anatomy head (masks from the CT), region readout, calibrated ($Z^{\circ}$) and image-refined ($Z$) decisions for 18 findings forming $K+J$ evidence records ($E$) | [src/edm](src/edm) |
+| ECW, evidence-conditioned writer | BioGPT conditioned on the evidence $E$ and the nearest training report; writes the draft $R_0$ before abstention | [src/ecw](src/ecw) |
+| ECC, evidence consistency check | optional abstention (post-draft, pre-ECC), removes draft sentences that contradict $Z$ or $Z^{\circ}$ (or mention unknown findings), states missing findings, consensus phrasing from $K_{\mathrm{c}}$ nearest training reports under evidence locks on $Z^{\circ}$ | [src/ecc](src/ecc) |
+| GEM, grounded explanation module | per-sentence support labels, retrieved knowledge and a locally run LLM (Qwen3.8-27B) cited explanation; applied after scoring | [src/gem](src/gem) |
 
 ![Framework](figures/framework.png)
 
@@ -21,21 +23,21 @@ and ablations: [results/](results/README.md) (CSV, written by stage 21).
 
 | system | BLEU-4 | METEOR | ROUGE-L | CE micro F1 | CE label macro F1 | GREEN |
 |---|---|---|---|---|---|---|
-| **Ours** | 28.7 ± 0.3 | 46.8 ± 0.2 | 39.1 ± 0.3 | 0.549 ± 0.001 | 0.516 ± 0.001 | 0.392 |
-| Reg2RG | 24.9 | 44.1 | 36.7 | 0.253 | 0.185 | 0.370 |
-| DiffVP | 25.1 | 43.5 | 33.3 | 0.403 | 0.327 | 0.341 |
-| M3D-LaMed (zero-shot) | 0.7 | 6.2 | 8.8 | 0.194 | 0.149 | 0.015 |
-| Reg2RG + ECC | 28.0 | 47.2 | 37.6 | 0.538 | 0.514 | 0.353 |
-| DiffVP + ECC | 29.0 | 48.3 | 38.0 | 0.539 | 0.509 | 0.352 |
-| M3D-LaMed + ECC | 28.2 | 47.9 | 37.1 | 0.539 | 0.510 | 0.361 |
+| **Proposed** | 28.69 ± 0.27 | 46.85 ± 0.21 | 39.13 ± 0.31 | 0.550 ± 0.001 | 0.516 ± 0.001 | 0.392 |
+| With abstention | 26.91 | 43.61 | 38.39 | 0.543 | 0.497 | 0.438 |
+| Reg2RG | 24.89 | 44.10 | 36.66 | 0.253 | 0.185 | 0.370 |
+| Reg2RG + ECC | 28.02 | 47.16 | 37.62 | 0.538 | 0.514 | 0.353 |
+| M3D-LaMed (zero-shot) | 0.67 | 6.24 | 8.77 | 0.194 | 0.149 | 0.015 |
+| M3D-LaMed + ECC | 28.23 | 47.89 | 37.13 | 0.539 | 0.510 | 0.361 |
 
-**CTRG-Chest-548K** (Reg2RG's test split)
+**CTRG-Chest-548K** (361 volumes, Reg2RG test split)
 
 | system | BLEU-4 | METEOR | ROUGE-L | CE micro F1 | CE label macro F1 | GREEN |
 |---|---|---|---|---|---|---|
-| **Ours** | 33.2 ± 0.1 | 51.1 ± 0.3 | 44.9 ± 0.6 | 0.450 ± 0.006 | 0.191 ± 0.015 | 0.440 |
-| Reg2RG | 32.0 | 49.7 | 47.8 | 0.361 | 0.056 | 0.470 |
-| Reg2RG + ECC | 33.9 | 52.0 | 44.5 | 0.447 | 0.196 | 0.427 |
+| **Proposed** | 33.20 ± 0.09 | 51.09 ± 0.31 | 44.95 ± 0.62 | 0.450 ± 0.006 | 0.191 ± 0.015 | 0.440 |
+| With abstention | 32.18 | 49.30 | 44.03 | 0.524 | 0.150 | 0.467 |
+| Reg2RG | 32.04 | 49.71 | 47.76 | 0.361 | 0.056 | 0.470 |
+| Reg2RG + ECC | 32.86 | 51.98 | 44.47 | 0.447 | 0.186 | 0.427 |
 
 "+ ECC": the baseline's report as the draft, passed through the same ECC without re-tuning.
 

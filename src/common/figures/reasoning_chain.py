@@ -379,8 +379,8 @@ def build(volume: str, trace: str, runs: Path, inventory: Path, out: Path) -> Pa
     end = s.sentence_bars(dx_ + 16, dy_ + 26, 172, [(bar(t), GREEN if stating(t) else GREY, None) for t in s_narr],
                           height=270 - 26 - (70 if trace in missing else 16))
     if trace in missing:
-        s.rect(dx_ + 16, end + 18, 172, 34, "none", OR, 3, 6, "7 4")
-        s.text(dx_ + 102, end + 44, f"no {short}", FS, "middle", 700, OR)
+        s.rect(dx_ + 4, end + 18, 200, 36, "none", OR, 3, 6, "7 4")
+        s.text(dx_ + 104, end + 44, f"{trace.lower()} omitted", FS, "middle", 700, OR)
     s.text(x0 + 100, y0 + 330, "draft", FS, "middle", italic=True)
     s.text(x0 + 100, y0 + 364, "R₀", FS + 2, "middle", 700, italic=True)
 
@@ -418,7 +418,7 @@ def build(volume: str, trace: str, runs: Path, inventory: Path, out: Path) -> Pa
     x0, y0 = X[0], R2
     s.panel(5, x0, y0, PW, PH, "Edit", "ECC")
     s.docs(x0 + 30, y0 + 96)
-    s.text(x0 + 66, y0 + 214, f"K = {chosen.get('k', 'K')}", FS, "middle", 700)
+    s.text(x0 + 66, y0 + 214, f"K<tspan font-size='20' dy='6'>c</tspan><tspan dy='-6'> = {chosen.get('k', 'K')}</tspan>", FS, "middle", 700)
     s.lock(x0 + 50, y0 + 270)
     s.text(x0 + 66, y0 + 336, "locks", FS, "middle", 700, OR)
     s.arrow(x0 + 120, y0 + 200, x0 + 156, y0 + 200, sw=3)
